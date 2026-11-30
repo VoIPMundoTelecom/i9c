@@ -95,8 +95,8 @@ Para atualizar a cobertura, basta substituir o `municipios.json` (mesmo formato:
 `[{ "name": "Cidade-4G", "lat": -25.4, "lng": -49.2 }, ...]`). A busca por cidade/endereço
 no mapa usa o geocoder do Leaflet (Nominatim/OSM).
 
-> Os tiles do mapa e o Leaflet são carregados de CDNs externos (OSM e unpkg), exigindo
-> internet do visitante — como no protótipo original.
+> O Leaflet e os plugins são servidos pelo próprio site (`public/vendor/`, com as licenças);
+> só os tiles do mapa vêm de fora (`tile.openstreetmap.org`, host único com preconnect).
 
 ## Formulário de portabilidade (backend)
 
