@@ -15,7 +15,8 @@
 
   var map = L.map("map", { scrollWheelZoom: true }).setView([-14.235, -51.9253], 4);
 
-  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  // Host único (sem a/b/c): uma conexão HTTP/2 só, aberta cedo pelo preconnect do <head>.
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
     attribution: "© OpenStreetMap · Grupo IVM Tecnologia"
   }).addTo(map);
@@ -97,38 +98,68 @@
     else window.addEventListener("load", function () { ocioso(fn); }, { once: true });
   }
 
-  depoisDeCarregar(function () { fetch(DADOS_URL)
-    .then(function (r) {
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      return r.json();
-    })
-    .then(function (data) {
-      // Cria os marcadores em fatias de até 10 ms, devolvendo o controle ao navegador
-      // entre elas (antes: um laço único de 73 mil pontos travava a página por segundos).
-      // O popup é montado só no clique (parseName dentro do bindPopup).
-      var lote = [];
-      var i = 0;
-      map.addLayer(markers);
-      function fatia() {
-        var fim = Date.now() + 10;
-        while (i < data.length && Date.now() < fim) {
-          var m = data[i++];
-          if (typeof m.lat !== "number" || typeof m.lng !== "number") continue;
-          var mk = L.marker([m.lat, m.lng], { icon: pin });
-          mk._nome = m.name || "";
-          mk.bindPopup(function (layer) { return popupHTML(parseName(layer._nome)); });
+  function erroAoCarregar(err) {
+    console.error("Erro ao carregar cobertura:", err);
+    if (status) status.innerHTML = "Não foi possível carregar o mapa agora. Tente recarregar a página ou fale pelo <a href='https://wa.me/558008000900' style='color:#136BA2;font-weight:600'>0800 800 0900</a>.";
+  }
+
+  // Cria os marcadores em fatias de até 4 ms (no celular lento do Lighthouse, 4x mais CPU,
+  // ficam abaixo de 50 ms), devolvendo o controle ao navegador entre elas.
+  // O popup é montado só no clique (parseName dentro do bindPopup).
+  function criarMarcadores(total, latLng, nomeDe) {
+    var lote = [];
+    var i = 0;
+    map.addLayer(markers);
+    function fatia() {
+      var fim = Date.now() + 4;
+      while (i < total && Date.now() < fim) {
+        var ll = latLng(i);
+        if (ll) {
+          var mk = L.marker(ll, { icon: pin });
+          mk._i = i;
+          mk.bindPopup(function (layer) { return popupHTML(parseName(nomeDe(layer._i))); });
           lote.push(mk);
         }
-        if (i < data.length) { setTimeout(fatia, 0); return; }
-        markers.addLayers(lote);
-        if (status) status.textContent = lote.length.toLocaleString("pt-BR") + " pontos de cobertura no mapa.";
+        i++;
       }
-      fatia();
-    })
-    .catch(function (err) {
-      console.error("Erro ao carregar cobertura:", err);
-      if (status) status.innerHTML = "Não foi possível carregar o mapa agora. Tente recarregar a página ou fale pelo <a href='https://wa.me/558008000900' style='color:#136BA2;font-weight:600'>0800 800 0900</a>.";
-    }); });
+      if (i < total) { setTimeout(fatia, 0); return; }
+      markers.addLayers(lote);
+      if (status) status.textContent = lote.length.toLocaleString("pt-BR") + " pontos de cobertura no mapa.";
+    }
+    fatia();
+  }
+
+  // Sem worker (navegador antigo): baixa e lê na própria página, como antes.
+  function carregarNaPagina() {
+    fetch(DADOS_URL)
+      .then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      })
+      .then(function (data) {
+        criarMarcadores(data.length,
+          function (k) { var m = data[k]; return (typeof m.lat === "number" && typeof m.lng === "number") ? [m.lat, m.lng] : null; },
+          function (k) { return data[k].name || ""; });
+      })
+      .catch(erroAoCarregar);
+  }
+
+  depoisDeCarregar(function () {
+    if (!window.Worker) return carregarNaPagina();
+    var w;
+    try { w = new Worker("/assets/cobertura-dados.worker.js"); } catch (e) { return carregarNaPagina(); }
+    w.onmessage = function (ev) {
+      var d = ev.data;
+      w.terminate();
+      if (d.erro) return erroAoCarregar(d.erro);
+      var c = d.coords, ini = d.inicio, txt = d.nomes;
+      criarMarcadores(d.n,
+        function (k) { return [c[k * 2], c[k * 2 + 1]]; },
+        function (k) { return txt.slice(ini[k], ini[k + 1]); });
+    };
+    w.onerror = function () { w.terminate(); carregarNaPagina(); };
+    w.postMessage({ url: new URL(DADOS_URL, location.href).href });
+  });
 
   // ---- Busca por endereço / rua / CEP (somente Brasil, pt-BR) ----
   if (L.Control && L.Control.Geocoder) {
