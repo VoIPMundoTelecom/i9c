@@ -3,6 +3,7 @@ titulo: 'Plano móvel empresarial: quantas linhas e qual franquia para cada uma'
 seoTitulo: 'Plano móvel empresarial: quantas linhas contratar · i9c'
 resumo: 'Como contar as linhas que a empresa precisa, escolher a franquia de cada função e montar o plano móvel empresarial sem pagar por internet que ninguém usa.'
 publicado: 2026-11-24
+atualizado: 2026-12-01
 categoria: empresas
 pilar: '/planos-empresas.html'
 relacionados: ['plano-de-celular-para-2-linhas', 'como-trazer-seu-numero-para-a-i9c']
@@ -22,6 +23,8 @@ faq:
     a: 'Não. Cada linha fica na faixa que a função pede, de 3GB a 160GB. O atendimento pode ficar em 5GB e quem faz videochamada todo dia em 50GB, por exemplo.'
   - q: 'Quanto custa cada linha do plano móvel empresarial da i9c?'
     a: 'Pelos cards do site (valores de 26/11/2026): 3GB por R$ 25,90 e 5GB por R$ 30,90, com ligações ilimitadas e 100 SMS; 15GB por R$ 40,90, com ligações ilimitadas e 100 SMS; 50GB por R$ 78,90, com ligações ilimitadas e 1.000 SMS; e 160GB por R$ 390,99 por linha.'
+  - q: 'Plano móvel para empresas ou plano controle: qual escolher?'
+    a: 'Na i9c, a linha de 15GB custa o mesmo nos dois (R$ 40,90, valores do site em 01/12/2026). O plano móvel para empresas junta várias linhas numa única gestão, cada uma na faixa que a função pede, de 3GB a 160GB. O plano controle atende uma linha só, nas faixas de 15GB, 30GB e 80GB.'
   - q: 'Dá para trazer os números que a empresa já usa?'
     a: 'Sim. A portabilidade é sem taxa de adesão, 100% online, e cada linha fica ativa em até 3 dias úteis.'
   - q: 'E se a equipe mudar de tamanho?'
@@ -66,6 +69,19 @@ Preços dos cards do site da i9c, valores de 26/11/2026, por linha:
 Exemplo de uma empresa com 10 linhas: 4 no atendimento em 5GB (R$ 123,60), 4 na rua em 15GB (R$ 163,60) e 2 gestores em 50GB (R$ 157,80). Total: **R$ 445,00**. Se todas as 10 estivessem em 50GB, seriam R$ 789,00. A diferença vem só de dar a cada função a faixa que ela usa.
 
 O exemplo é ilustrativo: o uso real da sua equipe é que decide a faixa.
+
+## Plano móvel para empresas ou plano controle?
+
+Quem tem poucas pessoas na equipe costuma comparar o plano móvel para empresas com um [plano controle](/planos-controle.html) para cada um. Na i9c, a linha de 15GB custa o mesmo nos dois: R$ 40,90 por mês (valores do site em 01/12/2026). A diferença está no resto:
+
+| | Plano móvel para empresas | Plano controle |
+|---|---|---|
+| Linhas | várias, numa única gestão | uma por plano |
+| Faixas | 3GB, 5GB, 15GB, 50GB e 160GB | 15GB, 30GB e 80GB |
+| Faixa menor que 15GB | sim, a partir de R$ 25,90 (3GB) | não |
+| Fidelidade | não | não |
+
+Se a maior parte da equipe só liga e manda mensagem, as faixas de 3GB e 5GB do plano para empresas saem mais em conta. Para a gestão dos celulares da equipe depois da contratação, o Grupo IVM tem o [Karretel](https://grupoivm.com.br/marcas/karretel/?utm_source=i9c&utm_medium=blog&utm_campaign=plano-movel-empresarial-quantas-linhas).
 
 ## Como contratar sem trocar o número de ninguém
 
