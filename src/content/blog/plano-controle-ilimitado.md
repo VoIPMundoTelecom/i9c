@@ -19,7 +19,7 @@ faq:
   - q: 'Existe plano controle com internet ilimitada?'
     a: 'Na i9c, não. A internet do plano controle tem franquia mensal: 15GB, 30GB ou 80GB, conforme o plano. Quando a franquia acaba, a velocidade é reduzida até a renovação, sem cobrança extra.'
   - q: 'As ligações do plano controle i9c são ilimitadas para qualquer operadora?'
-    a: 'Sim. As ligações são ilimitadas para qualquer operadora do Brasil, para uso pessoal. Para proteger a rede contra uso irregular, como equipamentos que fazem ligações em massa com chips de celular, existe um limite técnico de 2.000 minutos por mês.'
+    a: 'Sim. As ligações são ilimitadas para qualquer operadora do Brasil, para uso pessoal. Para proteger a rede contra uso irregular, como equipamentos que fazem ligações em massa com chips de celular, existe um limite técnico, descrito no rodapé dos planos.'
   - q: 'O WhatsApp desconta da internet no plano controle?'
     a: 'Não. WhatsApp, Facebook e Instagram não descontam da franquia de dados (sem direct e messenger).'
   - q: 'Quantos SMS vêm no plano controle?'
@@ -28,13 +28,13 @@ faq:
     a: 'Não. Nenhum plano da i9c tem fidelidade nem multa por cancelamento. Você pode sair quando quiser.'
 ---
 
-**Resposta curta:** quem procura um plano controle ilimitado quase sempre quer saber o que não acaba no meio do mês. No plano controle da i9c, o que é ilimitado são as **ligações**, para qualquer operadora do Brasil, para uso pessoal. A internet e os SMS têm franquia mensal. A internet vai de 15GB a 80GB, conforme o plano. Os SMS são 100 no Controle 15GB e 200 no Controle 30GB. WhatsApp, Facebook e Instagram não descontam da franquia (sem direct e messenger). Se a internet acabar antes do fim do mês, a velocidade é reduzida, sem cobrança extra. A conta não muda: o valor é fixo por mês. Pelos cards do site (valores de 01/12/2026), o Controle 15GB sai a partir de R$ 40,90, o 30GB a partir de R$ 57,90 e o 80GB a partir de R$ 194,99 por mês. Nenhum deles tem fidelidade. Compare os [planos controle](/planos-controle.html).
+**Resposta curta:** quem procura um plano controle ilimitado quase sempre quer saber o que não acaba no meio do mês. No plano controle da i9c, o que é ilimitado são as **ligações**, para qualquer operadora do Brasil, para uso pessoal. A internet e os SMS têm franquia mensal. A internet vai de 15GB a 80GB, conforme o plano. Os SMS são 100 no Controle 15GB e 200 no Controle 30GB. WhatsApp, Facebook e Instagram não descontam da franquia (sem direct e messenger). Se a internet acabar antes do fim do mês, a velocidade é reduzida, sem cobrança extra. A conta não muda: o valor é fixo por mês. Pelos cards do site (valores de 01/12/2026), o Controle 15GB sai a partir de R$ 40,90 e o 30GB a partir de R$ 57,90 por mês. Nenhum deles tem fidelidade. Compare os [planos controle](/planos-controle.html).
 
 ## O que é ilimitado no plano controle da i9c
 
 Nos três planos controle, as ligações são ilimitadas para qualquer operadora do Brasil. Fixo ou celular, a ligação não sai da franquia.
 
-O ilimitado é para uso pessoal. Para proteger a rede contra uso irregular, como equipamentos que fazem ligações em massa com chips de celular (chipeiras), existe um limite técnico de 2.000 minutos por mês. Na média, dá mais de uma hora de ligação por dia, todos os dias do mês.
+O ilimitado é para uso pessoal. Para proteger a rede contra uso irregular, como equipamentos que fazem ligações em massa com chips de celular (chipeiras), existe um limite técnico. O texto completo está no rodapé da [página de planos controle](/planos-controle.html).
 
 ## O que tem franquia: internet e SMS
 
@@ -44,9 +44,9 @@ A internet tem franquia mensal. O SMS também. Os números de cada plano, como e
 |---|---|---|---|---|
 | Controle 15GB | 15GB | Ilimitadas* | 100 | R$ 40,90/mês |
 | Controle 30GB | 30GB | Ilimitadas* | 200 | R$ 57,90/mês |
-| Controle 80GB | 80GB | Ilimitadas* | — | R$ 194,99/mês |
+| Controle 80GB | 80GB | Ilimitadas* | — | veja no card do site |
 
-\* Para uso pessoal, com limite técnico de 2.000 minutos por mês.
+\* Para uso pessoal, conforme a Política de Uso. O limite técnico contra uso irregular está no rodapé da página de planos.
 
 WhatsApp, Facebook e Instagram não descontam dos dados (sem direct e messenger). Quem usa o celular mais para mensagem gasta menos franquia do que imagina.
 
