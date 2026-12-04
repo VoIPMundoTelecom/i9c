@@ -4,8 +4,9 @@
  * Antes: o <nav> era `hidden md:flex` e não havia botão de menu (abaixo de 768px não tinha navegação).
  * O seletor leva para a página equivalente (src/i18n/rotas.ts); sem equivalente, para a home do idioma.
  */
-import { IDIOMAS, HREFLANG, NOME_IDIOMA, SIGLA_IDIOMA, linkIdioma, type Idioma, type Rota } from '../i18n/rotas';
+import { linkIdioma, type Idioma, type Rota } from '../i18n/rotas';
 import { ui } from '../i18n/ui';
+import SeletorIdioma from './SeletorIdioma.astro';
 import { contratarUrl } from '../data/planos';
 
 interface Props {
@@ -58,23 +59,7 @@ const CONTRATAR = contratarUrl(undefined, h.contratarMsg); // msg traduzida só 
     </nav>
     <div class="flex items-center gap-1">
       <!-- Seletor de idioma -->
-      <nav aria-label={t.idiomaRotulo} class="hidden sm:flex items-center mr-2 font-mono text-xs font-semibold">
-        <ul class="flex items-center">
-          {IDIOMAS.map((i) => (
-            <li>
-              <a
-                href={linkIdioma(rota, i)}
-                hreflang={HREFLANG[i]}
-                lang={HREFLANG[i]}
-                aria-label={NOME_IDIOMA[i]}
-                aria-current={i === idioma ? 'true' : undefined}
-                data-idioma={i}
-                class={`inline-grid place-items-center min-w-[2.25rem] h-9 px-1.5 rounded-full ${i === idioma ? 'text-i9c-azul bg-i9c-azulSoft' : 'text-cinza hover:text-i9c-azul'}`}
-              >{SIGLA_IDIOMA[i]}</a>
-            </li>
-          ))}
-        </ul>
-      </nav>
+      <SeletorIdioma id="idioma-topo" idioma={idioma} rota={rota} alinha="direita" class="hidden sm:block mr-2" />
       <!-- Provisório até existir o fluxo de contratação: abre o WhatsApp da i9c -->
       <a href={CONTRATAR} target="_blank" rel="noopener" data-lead="contratar" class="inline-flex items-center gap-1.5 bg-i9c-azul text-white text-sm font-semibold px-4 py-2.5 rounded-full hover:bg-i9c-azulDark transition-colors">
         {h.contratar}
@@ -98,17 +83,9 @@ const CONTRATAR = contratarUrl(undefined, h.contratarMsg); // msg traduzida só 
         <a href={l.href} hreflang={l.pt ? 'pt-BR' : undefined} class={`py-3 border-b border-cinza-100 text-base ${l.id === active ? 'text-i9c-azul font-semibold' : 'text-ivm-azul'}`}>{l.label}{l.pt && <span class="ml-1 font-mono text-xs text-cinza"> (PT)<span class="sr-only"> {t.emPortugues}</span></span>}</a>
       ))}
       <a href={AREA_CLIENTE} class="py-3 border-b border-cinza-100 text-base text-ivm-azul">{h.suaConta}</a>
-      <div class="py-3 flex items-center gap-2 sm:hidden" role="group" aria-label={t.idiomaRotulo}>
-        <span class="text-sm text-cinza mr-1" aria-hidden="true">{t.idiomaRotulo}:</span>
-        {IDIOMAS.map((i) => (
-          <a
-            href={linkIdioma(rota, i)}
-            hreflang={HREFLANG[i]}
-            lang={HREFLANG[i]}
-            aria-current={i === idioma ? 'true' : undefined}
-            class={`inline-flex items-center h-11 px-3 rounded-full text-sm font-semibold ${i === idioma ? 'text-i9c-azul bg-i9c-azulSoft' : 'text-ivm-azul border border-cinza-200'}`}
-          >{NOME_IDIOMA[i]}</a>
-        ))}
+      <div class="py-3 flex items-center justify-between sm:hidden">
+        <span class="text-base text-ivm-azul" aria-hidden="true">{t.idiomaRotulo}</span>
+        <SeletorIdioma id="idioma-menu" idioma={idioma} rota={rota} abre="cima" alinha="direita" />
       </div>
     </div>
   </nav>
