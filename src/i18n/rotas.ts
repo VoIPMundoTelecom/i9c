@@ -19,6 +19,8 @@ export const HREFLANG = { 'pt-br': 'pt-BR', en: 'en', es: 'es' } as const;
 export const OG_LOCALE = { 'pt-br': 'pt_BR', en: 'en_US', es: 'es_ES' } as const;
 export const NOME_IDIOMA = { 'pt-br': 'Português', en: 'English', es: 'Español' } as const;
 export const SIGLA_IDIOMA = { 'pt-br': 'PT', en: 'EN', es: 'ES' } as const;
+/** arquivo em public/vendor/flag-icons-7.5.0/ (inglês = us, igual ao en_US do og:locale) */
+export const BANDEIRA_IDIOMA = { 'pt-br': 'br', en: 'us', es: 'es' } as const;
 
 export const ROTAS = {
   home: { 'pt-br': '/', en: '/en/', es: '/es/' },

@@ -1,6 +1,7 @@
 ---
-import { IDIOMAS, HREFLANG, NOME_IDIOMA, linkIdioma, type Idioma, type Rota } from '../i18n/rotas';
+import type { Idioma, Rota } from '../i18n/rotas';
 import { ui } from '../i18n/ui';
+import SeletorIdioma from './SeletorIdioma.astro';
 import { consentimento } from '../data/consentimento';
 
 interface Props { idioma?: Idioma; rota?: Rota }
@@ -42,14 +43,10 @@ const f = t.footer;
             <li><a href={f.termos.href} class="hover:text-white">{f.termos.label}</a></li>
             <li><button type="button" data-consent-abrir class="text-left hover:text-white underline-offset-4 hover:underline">{consentimento(idioma).preferencias}</button></li>
           </ul>
-          <nav class="mt-6" aria-label={t.idiomaRotulo}>
+          <div class="mt-6">
             <div class="font-mono text-xs font-semibold uppercase tracking-widest text-laranja mb-3" aria-hidden="true">{t.idiomaRotulo}</div>
-            <ul class="flex flex-wrap gap-x-4 gap-y-2 text-sm text-white/75">
-              {IDIOMAS.map((i) => (
-                <li><a href={linkIdioma(rota, i)} hreflang={HREFLANG[i]} lang={HREFLANG[i]} aria-current={i === idioma ? 'true' : undefined} class={i === idioma ? 'text-white font-semibold underline underline-offset-4' : 'hover:text-white'}>{NOME_IDIOMA[i]}</a></li>
-              ))}
-            </ul>
-          </nav>
+            <SeletorIdioma id="idioma-rodape" idioma={idioma} rota={rota} tema="escuro" abre="cima" />
+          </div>
         </div>
       </div>
       <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 py-8 border-b border-white/10">

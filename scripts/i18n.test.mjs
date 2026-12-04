@@ -5,7 +5,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { ROTAS, IDIOMAS, HREFLANG, SITE, PAGINA_404 } from '../src/i18n/rotas.ts';
+import { ROTAS, IDIOMAS, HREFLANG, SITE, PAGINA_404, NOME_IDIOMA, SIGLA_IDIOMA, BANDEIRA_IDIOMA } from '../src/i18n/rotas.ts';
 
 const DIST = new URL('../dist/', import.meta.url).pathname;
 /** caminho da URL → arquivo no dist (build.format 'file': / → index.html, /en/ → en/index.html) */
@@ -87,6 +87,28 @@ test('sitemaps por idioma batem com a tabela; robots.txt lista os três', () => 
   assert.ok(pt.every((u) => !/\/(en|es)\//.test(u)), 'sitemap.xml (pt) com página en/es');
   const robots = readFileSync(join(DIST, 'robots.txt'), 'utf8');
   for (const s of ['sitemap.xml', 'sitemap-en.xml', 'sitemap-es.xml']) assert.match(robots, new RegExp(`Sitemap: ${SITE}/${s}`));
+});
+
+test('seletor de idioma: bandeira local + nome em texto, atual marcado, link para a página equivalente', () => {
+  for (const [rota, urls] of Object.entries(ROTAS)) {
+    for (const i of IDIOMAS) {
+      const html = ler(urls[i]);
+      const seletores = html.split(/<div\b[^>]*\sdata-seletor-idioma[^>]*>/).slice(1).map((s) => s.slice(0, s.indexOf('</ul>')));
+      assert.equal(seletores.length, 3, `${rota}/${i}: topo, menu do celular e rodapé`);
+      for (const s of seletores) {
+        const botao = s.slice(0, s.indexOf('</button>'));
+        assert.match(botao, new RegExp(`aria-label="(Idioma|Language): ${NOME_IDIOMA[i]} \\(${SIGLA_IDIOMA[i]}\\)"`));
+        assert.ok(botao.includes(`/${BANDEIRA_IDIOMA[i]}.svg"`), `${urls[i]}: bandeira do botão`);
+        const itens = [...s.matchAll(/<a\b[^>]*>[\s\S]*?<\/a>/g)].map(([a]) => a);
+        assert.deepEqual(itens.map((a) => attr(a, 'href')), IDIOMAS.map((x) => urls[x]), `${urls[i]}: links`);
+        assert.deepEqual(itens.map((a) => a.replace(/<[^>]+>/g, '').trim()), IDIOMAS.map((x) => NOME_IDIOMA[x]));
+        assert.deepEqual(itens.map((a) => /aria-current="true"/.test(a)), IDIOMAS.map((x) => x === i));
+        for (const [, src] of s.matchAll(/<img\b[^>]*\ssrc="([^"]+)"/g)) {
+          assert.ok(src.startsWith('/') && existsSync(join(DIST, src)), `${urls[i]}: bandeira ${src} não é local`);
+        }
+      }
+    }
+  }
 });
 
 test('404 por idioma: noindex, sem canonical, sem hreflang, lang certo; a raiz troca para /en/ e /es/', () => {
