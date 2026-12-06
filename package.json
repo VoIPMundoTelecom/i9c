@@ -3,10 +3,11 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "prebuild": "node scripts/cobertura-grupos.mjs",
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "test": "node --test scripts/contratar.test.mjs scripts/pagina-404.test.mjs scripts/relatorio-404.test.mjs scripts/cliente-cego.test.mjs scripts/i18n.test.mjs scripts/entidade.test.mjs scripts/continue-navegando.test.mjs scripts/karretel.test.mjs scripts/blog.test.mjs scripts/imagens.test.mjs scripts/sitemap-lastmod.test.mjs scripts/pixel-consentimento.test.mjs scripts/planos-givm.test.mjs scripts/catalogo-givm.test.mjs",
+    "test": "node --test scripts/contratar.test.mjs scripts/pagina-404.test.mjs scripts/relatorio-404.test.mjs scripts/cliente-cego.test.mjs scripts/i18n.test.mjs scripts/entidade.test.mjs scripts/continue-navegando.test.mjs scripts/karretel.test.mjs scripts/blog.test.mjs scripts/imagens.test.mjs scripts/sitemap-lastmod.test.mjs scripts/pixel-consentimento.test.mjs scripts/planos-givm.test.mjs scripts/catalogo-givm.test.mjs scripts/cobertura-grupos.test.mjs",
     "test:catalogo": "node --test scripts/catalogo-givm.test.mjs",
     "test:planos-givm": "node --test scripts/planos-givm.test.mjs",
     "test:sitemap": "node --test scripts/sitemap-lastmod.test.mjs",

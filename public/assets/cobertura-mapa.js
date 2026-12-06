@@ -1,5 +1,5 @@
 /* ============================================================
-   i9c — Mapa de cobertura (Leaflet + MarkerCluster + Geocoder)
+   i9c — Mapa de cobertura (Leaflet + grupos feitos no build + Geocoder)
    Cada ponto de municipios.json = uma localidade atendida.
    O campo "name" embute cidade + tecnologias, ex: "Curitiba-2G-3G-4G".
 
@@ -21,15 +21,14 @@
     attribution: "© OpenStreetMap · Grupo IVM Tecnologia"
   }).addTo(map);
 
-  // ---- Cluster na cor da marca (azul i9c) ----
-  function clusterIcon(cluster) {
-    var n = cluster.getChildCount();
+  // ---- Grupo na cor da marca (azul i9c) ----
+  function clusterIcon(n) {
     var size = n < 100 ? 38 : n < 1000 ? 46 : 54;
     return L.divIcon({
       html: '<div style="background:#136BA2;color:#fff;border:3px solid rgba(255,255,255,.85);' +
             'box-shadow:0 4px 14px -4px rgba(30,44,92,.6);width:100%;height:100%;border-radius:9999px;' +
             'display:flex;align-items:center;justify-content:center;font:700 13px/1 Inter,system-ui,sans-serif">' +
-            n + "</div>",
+            n.toLocaleString("pt-BR") + "</div>",
       className: "i9c-cluster",
       iconSize: L.point(size, size)
     });
@@ -45,14 +44,6 @@
     popupAnchor: [0, -7]
   });
 
-  var markers = L.markerClusterGroup({
-    chunkedLoading: true,           // carrega em lotes sem travar a UI (73k pontos)
-    chunkInterval: 10,              // lote curto: não vira tarefa longa nem em celular lento (TBT/INP)
-    chunkDelay: 30,
-    maxClusterRadius: 55,
-    spiderfyOnMaxZoom: true,
-    iconCreateFunction: clusterIcon
-  });
 
   var TECHS = ["5G", "4G", "3G", "2G"];
   function esc(s) {
@@ -90,12 +81,27 @@
 
   var status = document.getElementById("map-status");
 
-  // Os 73 mil pontos só começam a carregar depois que a página terminou de abrir
-  // (evento load + navegador ocioso), para não disputar com o primeiro desenho.
-  var ocioso = window.requestIdleCallback || function (fn) { return setTimeout(fn, 1); };
-  function depoisDeCarregar(fn) {
-    if (document.readyState === "complete") ocioso(fn);
-    else window.addEventListener("load", function () { ocioso(fn); }, { once: true });
+  // ---- Grupos prontos do build (scripts/cobertura-grupos.mjs, decisão de 30/11) ----
+  // Antes o MarkerCluster agrupava os 73 mil pontos no navegador (TBT alto no celular).
+  // Agora cada zoom tem o seu arquivo de grupos, feito no build; a página desenha só os
+  // grupos do zoom atual que estão na tela. Do zoom "zoomPontos" em diante (ruas), mostra
+  // os pontos um a um da área visível, com o popup de tecnologias.
+  var GRUPOS_URL = "/assets/cobertura-grupos/";
+  var Z_MIN = 3, Z_MAX = 12, Z_PONTOS = 13;
+  var camada = L.layerGroup().addTo(map);
+  var niveis = {};
+  var pontos = null;
+  var pedido = 0;
+
+  function baixarNivel(z) {
+    if (!niveis[z]) {
+      niveis[z] = fetch(GRUPOS_URL + "z" + z + ".json").then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      });
+      niveis[z].catch(function () { delete niveis[z]; });
+    }
+    return niveis[z];
   }
 
   function erroAoCarregar(err) {
@@ -103,62 +109,113 @@
     if (status) status.innerHTML = "Não foi possível carregar o mapa agora. Tente recarregar a página ou fale pelo <a href='https://wa.me/558008000900' style='color:#136BA2;font-weight:600'>0800 800 0900</a>.";
   }
 
-  // Cria os marcadores em fatias de até 4 ms (no celular lento do Lighthouse, 4x mais CPU,
-  // ficam abaixo de 50 ms), devolvendo o controle ao navegador entre elas.
-  // O popup é montado só no clique (parseName dentro do bindPopup).
-  function criarMarcadores(total, latLng, nomeDe) {
-    var lote = [];
-    var i = 0;
-    map.addLayer(markers);
-    function fatia() {
-      var fim = Date.now() + 4;
-      while (i < total && Date.now() < fim) {
-        var ll = latLng(i);
-        if (ll) {
-          var mk = L.marker(ll, { icon: pin });
-          mk._i = i;
-          mk.bindPopup(function (layer) { return popupHTML(parseName(nomeDe(layer._i))); });
-          lote.push(mk);
-        }
-        i++;
-      }
-      if (i < total) { setTimeout(fatia, 0); return; }
-      markers.addLayers(lote);
-      if (status) status.textContent = lote.length.toLocaleString("pt-BR") + " pontos de cobertura no mapa.";
+  function desenharGrupos(g, area, z) {
+    camada.clearLayers();
+    var proximo = Math.min(z + 2, Z_PONTOS);
+    for (var i = 0; i < g.length; i += 3) {
+      var lat = g[i], lng = g[i + 1], n = g[i + 2];
+      if (!area.contains([lat, lng])) continue;
+      var mk = L.marker([lat, lng], {
+        icon: n > 1 ? clusterIcon(n) : pin,
+        title: n > 1 ? n.toLocaleString("pt-BR") + " pontos de cobertura: aproximar" : "Ponto de cobertura: aproximar",
+        riseOnHover: true
+      });
+      mk.on("click", (function (ll) { return function () { map.setView(ll, proximo); }; })([lat, lng]));
+      camada.addLayer(mk);
     }
-    fatia();
   }
 
-  // Sem worker (navegador antigo): baixa e lê na própria página, como antes.
-  function carregarNaPagina() {
-    fetch(DADOS_URL)
-      .then(function (r) {
-        if (!r.ok) throw new Error("HTTP " + r.status);
-        return r.json();
-      })
-      .then(function (data) {
-        criarMarcadores(data.length,
-          function (k) { var m = data[k]; return (typeof m.lat === "number" && typeof m.lng === "number") ? [m.lat, m.lng] : null; },
-          function (k) { return data[k].name || ""; });
-      })
-      .catch(erroAoCarregar);
+  // Pontos um a um (só no zoom de rua): o municipios.json é baixado e lido num worker.
+  function baixarPontos() {
+    if (pontos) return pontos;
+    pontos = new Promise(function (ok, falha) {
+      function naPagina() {
+        fetch(DADOS_URL)
+          .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+          .then(function (data) {
+            var c = [], nomes = [];
+            data.forEach(function (m) {
+              if (!m || typeof m.lat !== "number" || typeof m.lng !== "number") return;
+              c.push(m.lat, m.lng); nomes.push(String(m.name || ""));
+            });
+            ok({ n: nomes.length, coords: c, nome: function (k) { return nomes[k]; } });
+          })
+          .catch(falha);
+      }
+      if (!window.Worker) return naPagina();
+      var w;
+      try { w = new Worker("/assets/cobertura-dados.worker.js"); } catch (e) { return naPagina(); }
+      w.onmessage = function (ev) {
+        var d = ev.data;
+        w.terminate();
+        if (d.erro) return falha(d.erro);
+        var ini = d.inicio, txt = d.nomes;
+        ok({ n: d.n, coords: d.coords, nome: function (k) { return txt.slice(ini[k], ini[k + 1]); } });
+      };
+      w.onerror = function () { w.terminate(); naPagina(); };
+      w.postMessage({ url: new URL(DADOS_URL, location.href).href });
+    });
+    pontos.catch(function () { pontos = null; });
+    return pontos;
   }
 
+  // Vários registros na mesma coordenada (ex.: "Maceio-3G" e "Maceio-4G") viram um pino só,
+  // com as tecnologias somadas no popup.
+  function infoDe(d, lista) {
+    var info = parseName(d.nome(lista[0]));
+    lista.forEach(function (k) {
+      parseName(d.nome(k)).techs.forEach(function (t) { if (info.techs.indexOf(t) === -1) info.techs.push(t); });
+    });
+    info.techs.sort(function (a, b) { return TECHS.indexOf(a) - TECHS.indexOf(b); });
+    return info;
+  }
+
+  function desenharPontos(d, area) {
+    camada.clearLayers();
+    var c = d.coords, porLugar = {}, ordem = [];
+    for (var k = 0; k < d.n; k++) {
+      var lat = c[k * 2], lng = c[k * 2 + 1];
+      if (!area.contains([lat, lng])) continue;
+      var chave = lat + "," + lng;
+      if (!porLugar[chave]) { porLugar[chave] = []; ordem.push(chave); }
+      porLugar[chave].push(k);
+    }
+    ordem.slice(0, 1500).forEach(function (chave) {
+      var lista = porLugar[chave];
+      var mk = L.marker([c[lista[0] * 2], c[lista[0] * 2 + 1]], { icon: pin, title: "Ver tecnologias deste ponto" });
+      mk.bindPopup(function () { return popupHTML(infoDe(d, lista)); });
+      camada.addLayer(mk);
+    });
+  }
+
+  function desenhar() {
+    var meu = ++pedido;
+    var z = map.getZoom();
+    var area = map.getBounds().pad(0.25);
+    if (z >= Z_PONTOS) {
+      baixarPontos().then(function (d) { if (meu === pedido) desenharPontos(d, area); }).catch(erroAoCarregar);
+      return;
+    }
+    baixarNivel(Math.max(Z_MIN, Math.min(Z_MAX, z))).then(function (d) {
+      Z_PONTOS = d.zoomPontos; Z_MIN = d.zoomMin; Z_MAX = d.zoomMax;
+      if (status && !status.dataset.ok) {
+        status.dataset.ok = "1";
+        status.textContent = d.total.toLocaleString("pt-BR") + " pontos de cobertura no mapa.";
+      }
+      if (meu === pedido) desenharGrupos(d.g, area, z);
+    }).catch(erroAoCarregar);
+  }
+
+  // Os grupos só começam a carregar depois que a página terminou de abrir
+  // (evento load + navegador ocioso), para não disputar com o primeiro desenho.
+  var ocioso = window.requestIdleCallback || function (fn) { return setTimeout(fn, 1); };
+  function depoisDeCarregar(fn) {
+    if (document.readyState === "complete") ocioso(fn);
+    else window.addEventListener("load", function () { ocioso(fn); }, { once: true });
+  }
   depoisDeCarregar(function () {
-    if (!window.Worker) return carregarNaPagina();
-    var w;
-    try { w = new Worker("/assets/cobertura-dados.worker.js"); } catch (e) { return carregarNaPagina(); }
-    w.onmessage = function (ev) {
-      var d = ev.data;
-      w.terminate();
-      if (d.erro) return erroAoCarregar(d.erro);
-      var c = d.coords, ini = d.inicio, txt = d.nomes;
-      criarMarcadores(d.n,
-        function (k) { return [c[k * 2], c[k * 2 + 1]]; },
-        function (k) { return txt.slice(ini[k], ini[k + 1]); });
-    };
-    w.onerror = function () { w.terminate(); carregarNaPagina(); };
-    w.postMessage({ url: new URL(DADOS_URL, location.href).href });
+    desenhar();
+    map.on("moveend", desenhar);
   });
 
   // ---- Busca por endereço / rua / CEP (somente Brasil, pt-BR) ----
