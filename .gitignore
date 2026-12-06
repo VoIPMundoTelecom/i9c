@@ -21,3 +21,6 @@ uploads/
 
 # Astro
 .astro/
+
+# Gerado no build (scripts/cobertura-grupos.mjs)
+public/assets/cobertura-grupos/
