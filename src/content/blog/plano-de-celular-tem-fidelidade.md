@@ -3,6 +3,7 @@ titulo: 'Plano de celular tem fidelidade? O que a Anatel permite e quando há mu
 seoTitulo: 'Plano de celular tem fidelidade? Regras da Anatel · i9c'
 resumo: 'Fidelidade no plano de celular só vale com benefício e por até 12 meses. Veja o que a regra da Anatel diz sobre multa, cancelamento e como escolher um plano sem fidelidade.'
 publicado: 2026-11-27
+atualizado: 2026-12-07
 categoria: planos
 relacionados: ['operadora-pode-cancelar-numero-por-falta-de-recarga', 'como-trazer-seu-numero-para-a-i9c']
 produto:
@@ -15,6 +16,8 @@ cta:
   botao: 'Ver os planos controle'
   href: '/planos-controle.html'
 faq:
+  - q: 'O que é fidelidade em um plano?'
+    a: 'É o tempo mínimo que você aceita ficar com a operadora em troca de uma vantagem, como desconto ou bônus. Se sair antes, paga multa proporcional. Plano sem fidelidade é o oposto: você cancela ou leva o número quando quiser, sem multa.'
   - q: 'Plano de celular pode ter fidelidade?'
     a: 'Pode, mas só em troca de um benefício descrito na oferta, como desconto ou bônus, e por no máximo 12 meses. A operadora também precisa oferecer a opção sem fidelidade.'
   - q: 'Quanto é a multa por cancelar antes do fim da fidelidade?'
@@ -27,9 +30,9 @@ faq:
 
 **Resposta curta:** plano de celular pode ter fidelidade, mas a regra da Anatel limita o que a operadora pode exigir. A fidelidade (o "prazo de permanência") só vale em troca de um benefício que esteja escrito na oferta, como um desconto na mensalidade ou um bônus de internet. Ela dura no máximo 12 meses. A operadora também precisa oferecer a mesma oferta sem fidelidade, para você escolher. Se você cancelar antes do prazo, a multa é proporcional ao tempo que falta e não pode passar do valor do benefício recebido. Essas regras estão no regulamento de direitos do consumidor de telecomunicações da Anatel (RGC, Resolução nº 765/2023), em vigor por completo desde 1º de setembro de 2025. Na i9c, nenhum plano tem fidelidade nem multa por cancelamento. Compare os [planos controle](/planos-controle.html).
 
-## O que é fidelidade no plano de celular
+## O que é fidelidade em um plano de celular
 
-Fidelidade é o compromisso de ficar um tempo mínimo com a operadora. Em troca, você ganha alguma vantagem na contratação. Se sair antes, paga uma multa.
+Fidelidade em um plano é o compromisso de ficar um tempo mínimo com a operadora. Em troca, você ganha alguma vantagem na contratação. Se sair antes, paga uma multa.
 
 O RGC chama isso de prazo de permanência. Três pontos valem para qualquer plano de celular:
 
@@ -38,6 +41,12 @@ O RGC chama isso de prazo de permanência. Três pontos valem para qualquer plan
 - **tem de existir a opção sem fidelidade:** você decide se quer o benefício com prazo ou o plano sem prazo.
 
 O prazo também não pode ser renovado sozinho. Uma nova fidelidade só começa com uma nova oferta e um novo benefício.
+
+### O que significa plano sem fidelidade
+
+Plano sem fidelidade não tem prazo mínimo. Você pode cancelar, trocar de plano ou levar o número para outra operadora no mês que quiser. Não há multa por sair.
+
+Na i9c, todos os planos funcionam assim: [pré-pago](/planos-pre-pago.html), [controle](/planos-controle.html), [família](/planos-familia.html) e empresas.
 
 ## Como funciona a multa se você cancelar antes
 
