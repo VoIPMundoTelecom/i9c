@@ -3,7 +3,7 @@ titulo: 'Plano móvel empresarial: quantas linhas e qual franquia para cada uma'
 seoTitulo: 'Plano móvel empresarial: quantas linhas contratar · i9c'
 resumo: 'Como contar as linhas que a empresa precisa, escolher a franquia de cada função e montar o plano móvel empresarial sem pagar por internet que ninguém usa.'
 publicado: 2026-11-24
-atualizado: 2026-12-01
+atualizado: 2026-12-10
 categoria: empresas
 pilar: '/planos-empresas.html'
 relacionados: ['plano-de-celular-para-2-linhas', 'como-trazer-seu-numero-para-a-i9c']
@@ -27,11 +27,15 @@ faq:
     a: 'Na i9c, a linha de 15GB custa o mesmo nos dois (R$ 40,90, valores do site em 01/12/2026). O plano móvel para empresas junta várias linhas numa única gestão, cada uma na faixa que a função pede, de 3GB a 160GB. O plano controle atende uma linha só, nas faixas de 15GB, 30GB e 80GB.'
   - q: 'Dá para trazer os números que a empresa já usa?'
     a: 'Sim. A portabilidade é sem taxa de adesão, 100% online, e cada linha fica ativa em até 3 dias úteis.'
+  - q: 'O número fica com a empresa se o funcionário sair?'
+    a: 'Sim. A linha é contratada pela empresa, então o número que os clientes conhecem continua com ela e pode passar para quem assumir a função.'
+  - q: 'A gestão dos celulares da equipe está incluída?'
+    a: 'Sim. Toda linha do plano para empresas da i9c vem com o Karretel Completo, a gestão de aparelhos (MDM) do Grupo IVM, sem custo adicional. Dá para ver onde está cada celular, instalar os apps de trabalho, aplicar regras de uso e bloquear ou apagar à distância um aparelho perdido.'
   - q: 'E se a equipe mudar de tamanho?'
     a: 'Como nenhum plano i9c tem fidelidade nem multa por cancelamento, dá para incluir linhas, trocar a faixa de uma linha ou cancelar quando a equipe mudar.'
 ---
 
-**Resposta curta:** um plano móvel empresarial é o plano de celular que a empresa contrata para a equipe, com várias linhas sob uma única gestão. Para saber quantas linhas contratar, conte quem atende cliente ou trabalha fora do escritório e precisa de um número da empresa, e não de um número pessoal. Depois, escolha a franquia de cada linha pela função, e não pelo cargo: quem mais liga e manda mensagem gasta pouca internet, quem trabalha na rua gasta mais, e quem faz videochamada todo dia gasta muito. Na i9c, cada linha pode ficar numa faixa diferente, de 3GB a 160GB, e todas têm ligações ilimitadas e pacote de SMS, WhatsApp, Facebook e Instagram inclusos (sem direct e messenger), Outlook e Waze sem descontar da franquia e nenhuma fidelidade. Assim a empresa começa pelo uso de hoje e ajusta quando a equipe mudar. Compare as faixas nos [planos para empresas](/planos-empresas.html).
+**Resposta curta:** um plano móvel empresarial é o plano de celular que a empresa contrata para a equipe, com várias linhas sob uma única gestão. Para saber quantas linhas contratar, conte quem atende cliente ou trabalha fora do escritório e precisa de um número da empresa, e não de um número pessoal. Depois, escolha a franquia de cada linha pela função, e não pelo cargo: quem mais liga e manda mensagem gasta pouca internet, quem trabalha na rua gasta mais, e quem faz videochamada todo dia gasta muito. Na i9c, cada linha pode ficar numa faixa diferente, de 3GB a 160GB, e todas têm ligações ilimitadas e pacote de SMS, WhatsApp, Facebook e Instagram inclusos (sem direct e messenger), Outlook e Waze sem descontar da franquia e nenhuma fidelidade. Assim a empresa começa pelo uso de hoje e ajusta quando a equipe mudar. Compare as faixas no [plano móvel empresarial da i9c](/planos-empresas.html).
 
 ## Quantas linhas a empresa precisa?
 
@@ -81,7 +85,13 @@ Quem tem poucas pessoas na equipe costuma comparar o plano móvel para empresas 
 | Faixa menor que 15GB | sim, a partir de R$ 25,90 (3GB) | não |
 | Fidelidade | não | não |
 
-Se a maior parte da equipe só liga e manda mensagem, as faixas de 3GB e 5GB do plano para empresas saem mais em conta. Para a gestão dos celulares da equipe depois da contratação, o Grupo IVM tem o [Karretel](https://grupoivm.com.br/marcas/karretel/?utm_source=i9c&utm_medium=blog&utm_campaign=plano-movel-empresarial-quantas-linhas).
+Se a maior parte da equipe só liga e manda mensagem, as faixas de 3GB e 5GB do plano para empresas saem mais em conta.
+
+## Linha da empresa ou celular pessoal do funcionário?
+
+A linha da empresa resolve duas coisas que o celular pessoal não resolve. A primeira é o número: o cliente liga sempre para o mesmo número, e ele continua com a empresa quando a pessoa sai ou muda de função. A segunda é o aparelho: a empresa consegue cuidar dos celulares de trabalho sem depender de cada funcionário.
+
+Na i9c, toda linha do plano para empresas vem com o Karretel Completo, a gestão de aparelhos (MDM) do Grupo IVM, sem custo adicional. Com ele, dá para ver onde está cada celular, instalar os apps de trabalho de uma vez, aplicar regras de uso e bloquear ou apagar à distância um aparelho perdido. Como preparar e entregar os aparelhos de quem trabalha na rua está no guia de [celular corporativo para equipe de campo](/blog/celular-corporativo-equipe-de-campo.html), e a apresentação completa da ferramenta, na página do [Karretel](https://grupoivm.com.br/marcas/karretel/?utm_source=i9c&utm_medium=blog&utm_campaign=plano-movel-empresarial-quantas-linhas).
 
 ## Como contratar sem trocar o número de ninguém
 
