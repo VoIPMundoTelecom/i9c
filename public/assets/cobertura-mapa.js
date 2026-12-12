@@ -16,8 +16,11 @@
   var map = L.map("map", { scrollWheelZoom: true }).setView([-14.235, -51.9253], 4);
 
   // Host único (sem a/b/c): uma conexão HTTP/2 só, aberta cedo pelo preconnect do <head>.
+  // detectRetina: em tela 2x (celular) pede o zoom seguinte em meio tamanho, para o tile ter a
+  // resolução da tela (image-size-responsive, Práticas recomendadas 96 → 100 no celular).
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
+    detectRetina: true,
     attribution: "© OpenStreetMap · Grupo IVM Tecnologia"
   }).addTo(map);
 
