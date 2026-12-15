@@ -3,10 +3,10 @@ titulo: 'Plano de celular para 2 linhas: família ou dois controles?'
 seoTitulo: 'Plano controle 2 linhas: família R$ 49,99 ou 2 controles · i9c'
 resumo: 'Plano para 2 linhas ou 2 pessoas: Família 15GB +1 linha a partir de R$ 49,99/mês ou dois Controle 15GB por R$ 81,80. Sem fidelidade. Veja qual compensa.'
 publicado: 2026-11-20
-atualizado: 2026-12-04
+atualizado: 2026-12-15
 categoria: planos
 pilar: '/planos-familia.html'
-relacionados: ['como-trazer-seu-numero-para-a-i9c', 'chip-so-whatsapp']
+relacionados: ['plano-controle-ilimitado', 'como-trazer-seu-numero-para-a-i9c']
 produto:
   href: '/planos-familia.html'
   titulo: 'Planos família'
@@ -22,7 +22,7 @@ faq:
   - q: 'Qual o plano de celular para 2 pessoas mais barato da i9c?'
     a: 'Para duas pessoas na mesma conta, o Família 15GB +1 linha, a partir de R$ 49,99 por mês: as duas linhas dividem 15GB e têm ligações ilimitadas. Se cada pessoa quer a sua franquia, dois Controle 15GB saem a partir de R$ 81,80 por mês (R$ 40,90 cada).'
   - q: 'Existe plano controle para 2 linhas?'
-    a: 'Na i9c, cada plano controle é de uma linha, com a franquia só dela: 15GB a partir de R$ 40,90 (ligações ilimitadas e 100 SMS), 30GB a partir de R$ 57,90 (ligações ilimitadas e 200 SMS) e 80GB a partir de R$ 194,99 por mês. Para duas linhas na mesma conta, com a internet dividida, o plano é o família.'
+    a: 'Na i9c, cada plano controle é de uma linha, com a franquia só dela. Para duas linhas, são dois controles: dois Controle 15GB saem a partir de R$ 81,80 por mês. O preço de cada plano controle e o botão de contratar estão na página de planos controle. Para duas linhas na mesma conta, com a internet dividida, o plano é o família.'
   - q: 'O que acontece quando a internet compartilhada acaba?'
     a: 'A velocidade é reduzida, sem cobrança extra. As ligações continuam ilimitadas e os apps inclusos seguem sem descontar da franquia.'
   - q: 'Posso trazer os dois números que já uso?'
@@ -39,6 +39,8 @@ A diferença está em quem é dono da internet.
 
 - **Família:** a franquia é uma só e fica compartilhada entre o titular e a linha adicional. Uma conta, um vencimento.
 - **Controle:** cada linha tem a sua franquia mensal, de 15GB a 80GB. Se uma pessoa gastar tudo no dia 10, a outra continua com a dela.
+
+O que é ilimitado e o que tem franquia em cada controle está explicado em [plano controle ilimitado](/blog/plano-controle-ilimitado.html); o preço de cada um e o botão de contratar ficam na página de [planos controle](/planos-controle.html).
 
 Nos dois jeitos as ligações são ilimitadas para qualquer operadora; nos controles de 15GB e 30GB vêm também 100 e 200 SMS por mês. O resto é igual: WhatsApp, Facebook e Instagram sem descontar dos dados (sem direct e messenger), velocidade reduzida depois da franquia (sem cobrança extra) e 5G onde houver cobertura.
 
@@ -65,7 +67,7 @@ Somando os preços da tabela acima, a diferença para duas pessoas fica assim:
 | 2 × Controle 15GB | 15GB para cada uma (30GB no total) | 2 | R$ 81,80/mês |
 | Controle 15GB + Controle 30GB | 15GB para uma e 30GB para a outra | 2 | R$ 98,80/mês |
 
-Ou seja: dois controles custam R$ 31,81 a mais por mês que o família, mas entregam o dobro de internet e franquias que não se misturam. Se as duas linhas juntas usam até 15GB por mês, o [plano família](/planos-familia.html) é o caminho mais barato para ter duas linhas. Se cada pessoa precisa da sua franquia garantida, os [planos controle](/planos-controle.html) são o caminho.
+Ou seja: dois controles custam R$ 31,81 a mais por mês que o família, mas entregam o dobro de internet e franquias que não se misturam. Se as duas linhas juntas usam até 15GB por mês, o [plano família](/planos-familia.html) é o caminho mais barato para ter duas linhas. Se cada pessoa precisa da sua franquia garantida, são dois controles: escolha a franquia de cada linha na página de [planos controle](/planos-controle.html) e contrate uma de cada vez.
 
 ## Como decidir em 3 perguntas
 

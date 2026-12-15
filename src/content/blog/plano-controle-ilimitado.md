@@ -3,6 +3,7 @@ titulo: 'Plano controle ilimitado: o que é ilimitado e o que tem franquia'
 seoTitulo: 'Plano controle ilimitado: ligações, SMS e internet · i9c'
 resumo: 'No plano controle, o ilimitado são as ligações. SMS e internet têm franquia mensal. Veja o que cada plano controle da i9c inclui, o que acontece quando a franquia acaba e como escolher.'
 publicado: 2026-12-01
+atualizado: 2026-12-15
 categoria: planos
 pilar: '/planos-controle.html'
 relacionados: ['plano-de-celular-tem-fidelidade', 'plano-de-celular-para-2-linhas']
@@ -24,6 +25,8 @@ faq:
     a: 'Não. WhatsApp, Facebook e Instagram não descontam da franquia de dados (sem direct e messenger).'
   - q: 'Quantos SMS vêm no plano controle?'
     a: 'O Controle 15GB vem com 100 SMS e o Controle 30GB com 200 SMS por mês. O de cada plano aparece no card da página de planos controle.'
+  - q: 'Como contratar o plano controle da i9c?'
+    a: 'Na página de planos controle, escolha a franquia (15GB, 30GB ou 80GB) e toque em Contratar no card do plano. O preço de cada plano aparece no próprio card. Se quiser manter o número que já usa, a portabilidade é sem taxa de adesão, 100% online, e a linha fica ativa em até 3 dias úteis.'
   - q: 'O plano controle ilimitado tem fidelidade?'
     a: 'Não. Nenhum plano da i9c tem fidelidade nem multa por cancelamento. Você pode sair quando quiser.'
 ---
@@ -67,6 +70,16 @@ Olhe o consumo dos últimos três meses no seu celular. Android e iPhone mostram
 Se duas pessoas da casa vão ter linha, compare antes com o plano família. A conta lado a lado está em [plano de celular para 2 linhas](/blog/plano-de-celular-para-2-linhas.html).
 
 Antes de contratar, confira o sinal no seu endereço no [mapa de cobertura](/mapa-de-cobertura.html). A i9c tem 5G onde houver cobertura.
+
+## Quanto custa e como contratar o plano controle
+
+O preço de cada plano controle está no card da [página de planos controle](/planos-controle.html), que é sempre a referência mais atual (a tabela acima mostra os valores de 01/12/2026). Para contratar:
+
+1. Escolha a franquia pelo seu consumo (veja a seção acima).
+2. Confira o sinal no seu endereço no [mapa de cobertura](/mapa-de-cobertura.html).
+3. Toque em **Contratar** no card do plano, na [página de planos controle](/planos-controle.html).
+
+Vai contratar para duas pessoas? Antes, compare com o plano família em [plano de celular para 2 linhas](/blog/plano-de-celular-para-2-linhas.html).
 
 ## Sem fidelidade e com o seu número
 
