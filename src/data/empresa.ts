@@ -10,6 +10,17 @@ export const EMPRESA = {
 } as const;
 
 /**
+ * App "Minha i9c" (botão "Seu app" do topo no celular, pedido do Fabricio em 15/12/2026).
+ * Sem link de loja, o botão abre a área do cliente (app.i9c.net.br, o mesmo portal que o app nativo carrega).
+ * Quando o app sair nas lojas, preencher aqui: Android abre a Play Store e iPhone/iPad a App Store (ou TestFlight).
+ */
+export const APP_I9C = {
+  web: EMPRESA.areaCliente,
+  android: '', // ex.: https://play.google.com/store/apps/details?id=<pacote>
+  ios: '', // ex.: https://apps.apple.com/br/app/<nome>/id<numero> ou https://testflight.apple.com/join/<codigo>
+} as const;
+
+/**
  * Encarregado pelo tratamento de dados (DPO) — LGPD art. 41, §1º: identidade e contato devem ser públicos.
  * Definido pelo Fabricio em 24/11/2026 (mesmo encarregado do Grupo IVM nos sites da Voipmundo).
  */
