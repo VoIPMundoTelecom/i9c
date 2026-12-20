@@ -1,9 +1,9 @@
 ---
 titulo: 'Plano móvel empresarial: quantas linhas e qual franquia para cada uma'
-seoTitulo: 'Plano móvel empresarial: quantas linhas contratar · i9c'
-resumo: 'Como contar as linhas que a empresa precisa, escolher a franquia de cada função e montar o plano móvel empresarial sem pagar por internet que ninguém usa.'
+seoTitulo: 'Plano móvel empresarial: quantas linhas e quanto custa · i9c'
+resumo: 'O que é o plano móvel empresarial, como contar as linhas que a empresa precisa, o que comparar no plano de celular para empresa e quanto custa cada linha.'
 publicado: 2026-11-24
-atualizado: 2026-12-10
+atualizado: 2026-12-20
 categoria: empresas
 pilar: '/planos-empresas.html'
 relacionados: ['plano-de-celular-para-2-linhas', 'como-trazer-seu-numero-para-a-i9c']
@@ -17,6 +17,8 @@ cta:
   botao: 'Ver os planos para empresas'
   href: '/planos-empresas.html'
 faq:
+  - q: 'O que é um plano móvel empresarial?'
+    a: 'É o plano de celular contratado pela empresa para a equipe: várias linhas numa única gestão, cada uma na franquia que a função pede, e os números ficam com a empresa. Na i9c, as linhas vão de 3GB a 160GB, todas com ligações ilimitadas, pacote de SMS e sem fidelidade.'
   - q: 'Como saber quantas linhas a empresa precisa?'
     a: 'Conte quem atende cliente pelo celular, quem trabalha fora do escritório, quem é chamado fora do horário e os aparelhos fixos de trabalho (balcão, portaria). Na dúvida, um consultor da i9c olha o uso de cada pessoa e sugere as linhas e as faixas.'
   - q: 'Todas as linhas precisam ter a mesma franquia?'
@@ -73,6 +75,20 @@ Preços dos cards do site da i9c, valores de 26/11/2026, por linha:
 Exemplo de uma empresa com 10 linhas: 4 no atendimento em 5GB (R$ 123,60), 4 na rua em 15GB (R$ 163,60) e 2 gestores em 50GB (R$ 157,80). Total: **R$ 445,00**. Se todas as 10 estivessem em 50GB, seriam R$ 789,00. A diferença vem só de dar a cada função a faixa que ela usa.
 
 O exemplo é ilustrativo: o uso real da sua equipe é que decide a faixa.
+
+## O que comparar num plano de celular para empresa
+
+Antes de pedir propostas, monte uma lista com os mesmos itens para todas as ofertas. Assim a comparação fica pelo que a equipe vai usar, e não só pelo preço da primeira linha:
+
+- **franquia por linha:** dá para ter faixas diferentes no mesmo plano, ou todas as linhas precisam ser iguais?
+- **ligações e SMS:** as ligações são ilimitadas para qualquer operadora? Quantos SMS vêm em cada faixa?
+- **apps que não descontam da franquia:** quais estão inclusos (na i9c, WhatsApp, Facebook e Instagram, sem direct e messenger, além de Outlook e Waze)?
+- **fidelidade e multa:** dá para incluir, trocar ou cancelar linhas sem multa quando a equipe mudar?
+- **portabilidade:** os números que os clientes já conhecem vêm junto, sem taxa?
+- **gestão dos aparelhos:** a empresa consegue cuidar dos celulares de trabalho (localizar, instalar apps, bloquear um aparelho perdido)?
+- **cobertura:** o sinal chega onde a equipe trabalha? Confira no mapa da operadora, endereço por endereço.
+
+Na i9c, as respostas estão nas seções abaixo e na página do [plano móvel empresarial](/planos-empresas.html).
 
 ## Plano móvel para empresas ou plano controle?
 
