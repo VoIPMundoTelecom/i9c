@@ -31,11 +31,22 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
+/* ===== Fontes de reserva com a medida das fontes do site =====
+   Enquanto a fonte do site não chega, o texto aparece em Arial/Liberation ajustada (largura e altura de linha)
+   para ocupar o mesmo espaço: quando a fonte troca, o texto não muda de linha e a página não "pula" (CLS).
+   Medidas contra Liberation Sans no texto do blog (Bricolage com opsz 96). */
+@font-face { font-family: 'Bricolage Grotesque Fallback'; font-weight: 400; src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('LiberationSans'), local('Arimo'), local('Helvetica'); size-adjust: 91.08%; ascent-override: 102.11%; descent-override: 29.64%; line-gap-override: 0%; }
+@font-face { font-family: 'Bricolage Grotesque Fallback'; font-weight: 700; src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('LiberationSans-Bold'), local('Arimo Bold'), local('Arimo-Bold'), local('Helvetica Bold'); size-adjust: 89.62%; ascent-override: 103.77%; descent-override: 30.13%; line-gap-override: 0%; }
+@font-face { font-family: 'Inter Fallback'; font-weight: 400; src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('LiberationSans'), local('Arimo'), local('Helvetica'); size-adjust: 105.05%; ascent-override: 92.22%; descent-override: 22.96%; line-gap-override: 0%; }
+@font-face { font-family: 'Inter Fallback'; font-weight: 700; src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('LiberationSans-Bold'), local('Arimo Bold'), local('Arimo-Bold'), local('Helvetica Bold'); size-adjust: 100.69%; ascent-override: 96.21%; descent-override: 23.96%; line-gap-override: 0%; }
+@font-face { font-family: 'Space Grotesk Fallback'; font-weight: 400; src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('LiberationSans'), local('Arimo'), local('Helvetica'); size-adjust: 105.35%; ascent-override: 93.40%; descent-override: 27.72%; line-gap-override: 0%; }
+@font-face { font-family: 'Space Grotesk Fallback'; font-weight: 700; src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('LiberationSans-Bold'), local('Arimo Bold'), local('Arimo-Bold'), local('Helvetica Bold'); size-adjust: 99.22%; ascent-override: 99.17%; descent-override: 29.43%; line-gap-override: 0%; }
+
 /* ===== CSS próprio do site (era o <style> repetido em cada página) ===== */
     html { scroll-behavior: smooth; }
-    body { font-family: 'Inter', system-ui, sans-serif; color: #1E2C5C; }
-    .font-display { font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-variation-settings: "opsz" 96; }
-    .font-mono { font-family: 'Space Grotesk', system-ui, sans-serif; }
+    body { font-family: 'Inter', 'Inter Fallback', system-ui, sans-serif; color: #1E2C5C; }
+    .font-display { font-family: 'Bricolage Grotesque', 'Bricolage Grotesque Fallback', system-ui, sans-serif; font-variation-settings: "opsz" 96; }
+    .font-mono { font-family: 'Space Grotesk', 'Space Grotesk Fallback', system-ui, sans-serif; }
     .num { font-variant-numeric: tabular-nums; }
     .grain { position: relative; }
     .grain::after {

@@ -9,16 +9,19 @@ module.exports = {
       "fontFamily": {
         "display": [
           "\"Bricolage Grotesque\"",
+          "\"Bricolage Grotesque Fallback\"",
           "system-ui",
           "sans-serif"
         ],
         "sans": [
           "Inter",
+          "\"Inter Fallback\"",
           "system-ui",
           "sans-serif"
         ],
         "mono": [
           "\"Space Grotesk\"",
+          "\"Space Grotesk Fallback\"",
           "system-ui",
           "sans-serif"
         ]
