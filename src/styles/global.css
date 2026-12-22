@@ -42,11 +42,20 @@
 @font-face { font-family: 'Space Grotesk Fallback'; font-weight: 400; src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('LiberationSans'), local('Arimo'), local('Helvetica'); size-adjust: 105.35%; ascent-override: 93.40%; descent-override: 27.72%; line-gap-override: 0%; }
 @font-face { font-family: 'Space Grotesk Fallback'; font-weight: 700; src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('LiberationSans-Bold'), local('Arimo Bold'), local('Arimo-Bold'), local('Helvetica Bold'); size-adjust: 99.22%; ascent-override: 99.17%; descent-override: 29.43%; line-gap-override: 0%; }
 
+/* Segunda reserva: sistemas sem Arial/Liberation (Linux só com DejaVu, como o robô do PageSpeed parece ter).
+   Mesma ideia, medida contra DejaVu Sans. Só entra se a primeira reserva não existir no aparelho. */
+@font-face { font-family: 'Bricolage Grotesque Fallback DV'; font-weight: 400; src: local('DejaVu Sans'), local('DejaVuSans'); size-adjust: 82.05%; ascent-override: 113.35%; descent-override: 32.91%; line-gap-override: 0%; }
+@font-face { font-family: 'Bricolage Grotesque Fallback DV'; font-weight: 700; src: local('DejaVu Sans Bold'), local('DejaVuSans-Bold'); size-adjust: 76.25%; ascent-override: 121.97%; descent-override: 35.41%; line-gap-override: 0%; }
+@font-face { font-family: 'Inter Fallback DV'; font-weight: 400; src: local('DejaVu Sans'), local('DejaVuSans'); size-adjust: 94.64%; ascent-override: 102.36%; descent-override: 25.49%; line-gap-override: 0%; }
+@font-face { font-family: 'Inter Fallback DV'; font-weight: 700; src: local('DejaVu Sans Bold'), local('DejaVuSans-Bold'); size-adjust: 85.66%; ascent-override: 113.09%; descent-override: 28.16%; line-gap-override: 0%; }
+@font-face { font-family: 'Space Grotesk Fallback DV'; font-weight: 400; src: local('DejaVu Sans'), local('DejaVuSans'); size-adjust: 94.92%; ascent-override: 103.67%; descent-override: 30.76%; line-gap-override: 0%; }
+@font-face { font-family: 'Space Grotesk Fallback DV'; font-weight: 700; src: local('DejaVu Sans Bold'), local('DejaVuSans-Bold'); size-adjust: 84.42%; ascent-override: 116.56%; descent-override: 34.59%; line-gap-override: 0%; }
+
 /* ===== CSS próprio do site (era o <style> repetido em cada página) ===== */
     html { scroll-behavior: smooth; }
-    body { font-family: 'Inter', 'Inter Fallback', system-ui, sans-serif; color: #1E2C5C; }
-    .font-display { font-family: 'Bricolage Grotesque', 'Bricolage Grotesque Fallback', system-ui, sans-serif; font-variation-settings: "opsz" 96; }
-    .font-mono { font-family: 'Space Grotesk', 'Space Grotesk Fallback', system-ui, sans-serif; }
+    body { font-family: 'Inter', 'Inter Fallback', 'Inter Fallback DV', system-ui, sans-serif; color: #1E2C5C; }
+    .font-display { font-family: 'Bricolage Grotesque', 'Bricolage Grotesque Fallback', 'Bricolage Grotesque Fallback DV', system-ui, sans-serif; font-variation-settings: "opsz" 96; }
+    .font-mono { font-family: 'Space Grotesk', 'Space Grotesk Fallback', 'Space Grotesk Fallback DV', system-ui, sans-serif; }
     .num { font-variant-numeric: tabular-nums; }
     .grain { position: relative; }
     .grain::after {

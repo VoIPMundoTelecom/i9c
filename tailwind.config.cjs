@@ -10,18 +10,21 @@ module.exports = {
         "display": [
           "\"Bricolage Grotesque\"",
           "\"Bricolage Grotesque Fallback\"",
+          "\"Bricolage Grotesque Fallback DV\"",
           "system-ui",
           "sans-serif"
         ],
         "sans": [
           "Inter",
           "\"Inter Fallback\"",
+          "\"Inter Fallback DV\"",
           "system-ui",
           "sans-serif"
         ],
         "mono": [
           "\"Space Grotesk\"",
           "\"Space Grotesk Fallback\"",
+          "\"Space Grotesk Fallback DV\"",
           "system-ui",
           "sans-serif"
         ]
