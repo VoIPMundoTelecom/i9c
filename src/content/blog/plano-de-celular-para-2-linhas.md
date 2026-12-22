@@ -3,7 +3,7 @@ titulo: 'Plano de celular para 2 linhas: família ou dois controles?'
 seoTitulo: 'Plano controle 2 linhas: família R$ 49,99 ou 2 controles · i9c'
 resumo: 'Plano para 2 linhas ou 2 pessoas: Família 15GB +1 linha a partir de R$ 49,99/mês ou dois Controle 15GB por R$ 81,80. Sem fidelidade. Veja qual compensa.'
 publicado: 2026-11-20
-atualizado: 2026-12-15
+atualizado: 2026-12-22
 categoria: planos
 pilar: '/planos-familia.html'
 relacionados: ['plano-controle-ilimitado', 'como-trazer-seu-numero-para-a-i9c']
@@ -76,6 +76,15 @@ Ou seja: dois controles custam R$ 31,81 a mais por mês que o família, mas entr
 3. **As duas pessoas usam muito vídeo e redes sociais fora de casa?** Aí a franquia separada de cada controle evita que o consumo de um derrube a internet do outro no meio do mês.
 
 Na dúvida, comece pelo que parece mais perto do seu uso. Como nenhum plano i9c tem fidelidade nem multa por cancelamento, dá para trocar quando a conta mostrar outra coisa.
+
+## Exemplos: qual opção para cada dupla
+
+Os mesmos preços da tabela, aplicados a situações comuns de quem procura plano para 2 linhas:
+
+- **Casal que usa internet parecida e pouco fora de casa:** Família 15GB +1 linha, a partir de R$ 49,99/mês, uma conta só.
+- **Pai ou mãe com filho que vive no vídeo fora do Wi-Fi:** dois controles, com a franquia maior para quem usa mais (Controle 15GB + Controle 30GB, a partir de R$ 98,80/mês). Assim o consumo de um não acaba com a internet do outro.
+- **Você e um pai, mãe ou avó que usa pouco:** a linha de quem usa pouco pode entrar como adicional do família; o guia de [plano de celular para idoso](/blog/plano-de-celular-para-idoso.html) mostra como escolher pelo uso real.
+- **Uma linha pessoal e outra do trabalho:** se a segunda linha é contratada pela empresa, veja o [plano móvel empresarial](/blog/plano-movel-empresarial-quantas-linhas.html), que tem faixas a partir de 3GB.
 
 ## Dá para levar os números que vocês já usam?
 
