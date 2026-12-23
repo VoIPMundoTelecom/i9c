@@ -77,6 +77,8 @@ const lista = {
           <button type="button" class="blog-chip" aria-pressed="false" data-cat={c}>{CATEGORIAS[c]}</button>
         ))}
       </div>
+      {/* Mostra os filtros aqui, antes da lista chegar: se só aparecessem no script do fim da página, a lista já desenhada descia (CLS). Sem JS continuam escondidos. */}
+      <script is:inline>document.querySelector('[data-blog-filtro]').classList.replace('hidden', 'flex');</script>
 
       <ol class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-blog-lista>
         {posts.map((p) => (
@@ -119,8 +121,6 @@ const lista = {
   (function () {
     var f = document.querySelector('[data-blog-filtro]'), l = document.querySelector('[data-blog-lista]');
     if (!f || !l) return;
-    f.classList.remove('hidden');
-    f.classList.add('flex');
     f.addEventListener('click', function (e) {
       var b = e.target.closest('button[data-cat]');
       if (!b) return;
