@@ -1,9 +1,9 @@
 ---
-titulo: 'Plano móvel empresarial: quantas linhas e qual franquia para cada uma'
+titulo: 'Plano de celular para empresas: quantas linhas e qual franquia para cada uma'
 seoTitulo: 'Plano móvel empresarial: quantas linhas e quanto custa · i9c'
 resumo: 'O que é o plano móvel empresarial, como contar as linhas que a empresa precisa, o que comparar no plano de celular para empresa e quanto custa cada linha.'
 publicado: 2026-11-24
-atualizado: 2026-12-20
+atualizado: 2026-12-27
 categoria: empresas
 pilar: '/planos-empresas.html'
 relacionados: ['plano-de-celular-para-2-linhas', 'como-trazer-seu-numero-para-a-i9c']
@@ -117,4 +117,4 @@ Antes de fechar, confira o sinal onde a equipe trabalha no [mapa de cobertura](/
 
 ## E o telefone fixo da empresa?
 
-O plano móvel cuida dos celulares. Se a empresa também quer um número fixo que toque em vários ramais, inclusive no celular, a Voipmundo, do Grupo IVM, tem o [PABX virtual](https://voipmundo.com.br/pabx-virtual/?utm_source=i9c&utm_medium=blog&utm_campaign=plano-movel-empresarial-quantas-linhas).
+O plano móvel cuida dos celulares. Quem procura um "plano de telefonia empresarial" muitas vezes quer as duas coisas: as linhas móveis da equipe e um número fixo para o cliente ligar. A parte móvel está neste guia e nos [planos para empresas](/planos-empresas.html) da i9c. Para o fixo, um número que toque em vários ramais, inclusive no celular, a Voipmundo, do Grupo IVM, tem o [PABX virtual](https://voipmundo.com.br/pabx-virtual/?utm_source=i9c&utm_medium=blog&utm_campaign=plano-movel-empresarial-quantas-linhas), com URA e filas.
