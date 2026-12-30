@@ -33,9 +33,9 @@ export const CONTRATAR = {
   'prepago-1gb': 'Pré-pago 1GB · 30 dias',
   'prepago-10gb': 'Pré-pago 10GB · 7 dias',
   'prepago-30gb': 'Pré-pago 30GB · 30 dias',
-  'black-1gb': 'Black Individual 1GB · 30 dias',
   // Black e Flex do catálogo do givm (catalogo-givm.ts): um id por plano da rota pública. Plano novo na rota sem id
   // aqui quebra o build (ver CARDS_CATALOGO).
+  'black-1gb': 'Black Individual 1GB · 30 dias',
   'black-3gb': 'Black 03GB · 30 dias',
   'black-5gb': 'Black Individual 5GB · 30 dias',
   'black-6gb': 'Black 06GB · 30 dias',
@@ -78,7 +78,7 @@ export const CODIGO_GIVM: Record<ContratarId, string | null> = {
   'prepago-1gb': null,
   'prepago-10gb': null,
   'prepago-30gb': null,
-  'black-1gb': null,
+  'black-1gb': '623cca67-487e-4a3b-be08-71d2db42b16d',
   'black-3gb': '5aea0e92-2ce0-44e1-aa6c-de94e003de87',
   'black-5gb': '236a7813-d2c0-4259-bf50-e8eda1d88fdd',
   'black-6gb': 'e0833991-1186-4c54-84bb-0567b8730644',
@@ -169,7 +169,7 @@ export interface PlanoGivm {
 
 /**
  * Planos do site com equivalente no catálogo do givm (marca i9c): preço e franquia do givm em 26/11/2026,
- * revisados pelo Fabricio (média do mercado). Os outros 9 planos do site (Black 1GB, Pré 1GB, Pré 10GB semanal,
+ * revisados pelo Fabricio (média do mercado). Os outros 8 planos do site (Pré 1GB, Pré 10GB semanal,
  * Controle 80GB, os 4 Família e Empresas 160GB) NÃO existem no givm e seguem com o preço antigo até o Fabricio
  * decidir (criar no givm ou tirar do site).
  *
@@ -200,6 +200,7 @@ export const GIVM_I9C = {
  * do givm passados pela HUB em 27/11 (fallback até a rota devolver o campo).
  */
 const SMS_BLACK_NOVOS: Record<string, number> = {
+  '+Black 01GB': 100, // criado no givm em 30/12 (Fabricio)
   '+Black 06GB': 100, // I9C-9
   '+Black 12GB': 100, // I9C-4
   '+Black 20GB': 300, // I9C-17
@@ -260,7 +261,6 @@ export const PRECO_CONTRATAR: Record<ContratarId, number> = {
   'prepago-1gb': PLANOS['prepago-1gb'].preco, // sem equivalente no givm
   'prepago-10gb': 41.99, // sem equivalente no givm
   'prepago-30gb': GIVM_I9C['prepago-30gb'].preco,
-  'black-1gb': 15.99, // sem equivalente no givm
   ...(Object.fromEntries(CARDS_CATALOGO.map((c) => [c.id, c.preco])) as Record<string, number>),
   'black-5gb': GIVM_I9C['black-5gb'].preco,
   'black-10gb': GIVM_I9C['black-10gb'].preco,
@@ -366,14 +366,13 @@ export function cardsCatalogo(familia: 'black' | 'flex', idioma: IdiomaCards): s
 }
 
 /**
- * {{ofertas:black:<idioma>}} → AggregateOffer da página Black, na ordem dos cards: Black 1GB (fora do givm),
- * os Black do catálogo e os Flex.
+ * {{ofertas:black:<idioma>}} → AggregateOffer da página Black, na ordem dos cards: os Black do catálogo e
+ * os Flex.
  */
 export function ofertasPaginaBlack(idioma: IdiomaCards): string {
   const t = TXT[idioma];
   const url = `https://i9c.net.br${ROTAS['planos-black'][idioma as Idioma]}`;
   const lista = [
-    { name: `1GB · ${t.dias}`, price: PRECO_CONTRATAR['black-1gb'] },
     ...CARDS_CATALOGO.map((c) => ({ name: `${c.familia === 'flex' ? 'Flex ' : ''}${c.gb}GB · ${t.dias}`, price: c.preco })),
   ];
   const precos = lista.map((o) => o.price);
