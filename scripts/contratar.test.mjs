@@ -16,23 +16,31 @@ const attr = (tag, nome) => tag.match(new RegExp(`${nome}="([^"]*)"`))?.[1];
 
 const botoes = (html) => [...html.matchAll(/<a [^>]*data-lead="contratar"[^>]*>/g)].map((m) => m[0]);
 
-test('formulário: ?plano=<código do givm>; WhatsApp (provisório): o plano vai no texto', () => {
+test('com id no de-para: formulário com ?plano=<id do givm>; sem id: WhatsApp com o plano no texto', () => {
   for (const [id, nome] of Object.entries(CONTRATAR)) {
     const u = new URL(contratarUrl(id));
-    if (CONTRATAR_URL.startsWith('https://wa.me/')) assert.ok(u.searchParams.get('text').includes(nome), id);
-    else assert.equal(u.searchParams.get('plano'), CODIGO_GIVM[id]);
+    if (CONTRATAR_URL.startsWith('https://wa.me/') || !CODIGO_GIVM[id]) {
+      assert.equal(u.hostname, 'wa.me', id);
+      assert.ok(u.searchParams.get('text').includes(nome), id);
+    } else {
+      assert.equal(u.origin + u.pathname, CONTRATAR_URL, id);
+      assert.equal(u.searchParams.get('plano'), CODIGO_GIVM[id]);
+    }
   }
 });
 
-test('de-para: um código por plano, no formato do givm (I9C-<n>), sem repetir', () => {
+test('de-para: UUID do givm em todo Black/Flex do catálogo, sem repetir; os outros ficam no WhatsApp', () => {
   assert.deepEqual(Object.keys(CODIGO_GIVM).sort(), Object.keys(CONTRATAR).sort());
   const preenchidos = Object.values(CODIGO_GIVM).filter(Boolean);
-  for (const c of preenchidos) assert.match(c, /^I9C-\d+$/);
+  for (const c of preenchidos) assert.match(c, /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/);
   assert.equal(new Set(preenchidos).size, preenchidos.length, 'código do givm repetido');
-  if (!CONTRATAR_URL.startsWith('https://wa.me/')) assert.equal(preenchidos.length, Object.keys(CONTRATAR).length);
+  for (const [id, codigo] of Object.entries(CODIGO_GIVM)) {
+    const noFormulario = /^(black|flex)-/.test(id) && id !== 'black-1gb'; // Black 1GB não existe no givm
+    assert.equal(Boolean(codigo), noFormulario, id);
+  }
 });
 
-test('formulário sem código no de-para não monta link (trava antes de ligar o formulário)', () => {
+test('formulário sem id no de-para não monta link', () => {
   const base = 'https://contratar.i9c.net.br/';
   for (const id of Object.keys(CONTRATAR)) {
     if (CODIGO_GIVM[id]) assert.equal(formularioUrl(base, id), `${base}?plano=${CODIGO_GIVM[id]}`);
