@@ -26,7 +26,7 @@ faq:
   - q: 'Como funciona o chip pré-pago?'
     a: 'Você paga antes de usar. Cada recarga compra um pacote com internet e prazo de validade. Enquanto o pacote vale, a linha funciona normalmente; quando ele vence ou a internet acaba, você faz uma nova recarga. Não chega fatura e não há fidelidade.'
   - q: 'Posso usar o meu número atual no chip pré-pago?'
-    a: 'Pode, pela portabilidade. Ela é gratuita, feita online e fica pronta em até 3 dias úteis. O número precisa estar no seu nome e ser do mesmo DDD. O saldo da operadora antiga não vem junto, então use os créditos antes da troca.'
+    a: 'Pode, pela portabilidade. Ela tem taxa única de R$ 10,00, é feita online e fica pronta em até 3 dias úteis. O número precisa estar no seu nome e ser do mesmo DDD. O saldo da operadora antiga não vem junto, então use os créditos antes da troca.'
   - q: 'O chip pré-pago para de funcionar se eu não recarregar?'
     a: 'Não de uma vez. Quando os créditos acabam ou vencem, a operadora avisa. Quinze dias depois do aviso, sem recarga, a linha pode ser suspensa. O cancelamento só pode acontecer depois de 60 dias de suspensão, com novo aviso: pelo menos 75 dias depois do primeiro.'
 ---

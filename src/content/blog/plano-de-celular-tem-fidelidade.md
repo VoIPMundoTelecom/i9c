@@ -25,7 +25,7 @@ faq:
   - q: 'O plano controle da i9c tem fidelidade?'
     a: 'Não. Nenhum plano da i9c tem fidelidade nem multa por cancelamento: pré-pago, controle, família ou empresas.'
   - q: 'Posso levar meu número para um plano sem fidelidade?'
-    a: 'Sim. A portabilidade é um direito regulado pela Anatel. Na i9c ela é sem taxa de adesão e 100% online. Se o plano antigo tiver fidelidade em curso, a multa proporcional do contrato antigo pode ser cobrada por quem ofereceu o benefício.'
+    a: 'Sim. A portabilidade é um direito regulado pela Anatel. Na i9c ela tem taxa única de R$ 10,00 por número e é 100% online. Se o plano antigo tiver fidelidade em curso, a multa proporcional do contrato antigo pode ser cobrada por quem ofereceu o benefício.'
 ---
 
 **Resposta curta:** plano de celular pode ter fidelidade, mas a regra da Anatel limita o que a operadora pode exigir. A fidelidade (o "prazo de permanência") só vale em troca de um benefício que esteja escrito na oferta, como um desconto na mensalidade ou um bônus de internet. Ela dura no máximo 12 meses. A operadora também precisa oferecer a mesma oferta sem fidelidade, para você escolher. Se você cancelar antes do prazo, a multa é proporcional ao tempo que falta e não pode passar do valor do benefício recebido. Essas regras estão no regulamento de direitos do consumidor de telecomunicações da Anatel (RGC, Resolução nº 765/2023), em vigor por completo desde 1º de setembro de 2025. Na i9c, nenhum plano tem fidelidade nem multa por cancelamento. Compare os [planos controle](/planos-controle.html).

@@ -61,9 +61,9 @@ export const PAGINAS = {
   },
   portabilidade: {
     href: '/portabilidade.html', rota: 'portabilidade',
-    'pt-br': { titulo: 'Portabilidade', resumo: 'Traga seu número para a i9c, de graça e sem ficar sem linha.' },
-    en: { titulo: 'Number portability', resumo: 'Bring your number to i9c, free of charge and without losing service.' },
-    es: { titulo: 'Portabilidad numérica', resumo: 'Trae tu número a i9c, gratis y sin quedarte sin línea.' },
+    'pt-br': { titulo: 'Portabilidade', resumo: 'Traga seu número para a i9c, com tudo online e sem ficar sem linha.' },
+    en: { titulo: 'Number portability', resumo: 'Bring your number to i9c, fully online and without losing service.' },
+    es: { titulo: 'Portabilidad numérica', resumo: 'Trae tu número a i9c, todo en línea y sin quedarte sin línea.' },
   },
   'politica-de-privacidade': {
     href: '/politica-de-privacidade.html', rota: 'politica-de-privacidade',

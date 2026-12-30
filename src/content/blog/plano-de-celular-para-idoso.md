@@ -23,7 +23,7 @@ faq:
   - q: 'O que acontece se o idoso esquecer de recarregar?'
     a: 'Não perde o número de uma vez. Quando os créditos acabam ou vencem, a operadora avisa. Quinze dias depois do aviso, sem recarga, a linha pode ser suspensa, mas continua ligando para emergência. O cancelamento só pode vir depois de 60 dias de suspensão, com novo aviso. Se o esquecimento é frequente, o controle evita o problema.'
   - q: 'O idoso precisa trocar de número?'
-    a: 'Não. O número vem pela portabilidade, sem taxa de adesão e 100% online, e fica pronto em até 3 dias úteis. O número precisa estar no nome de quem pede.'
+    a: 'Não. O número vem pela portabilidade, com taxa única de R$ 10,00 por número e 100% online, e fica pronto em até 3 dias úteis. O número precisa estar no nome de quem pede.'
 ---
 
 **Resposta curta:** o melhor **plano de celular para idoso** é o que combina com o uso dele, e não o mais completo. Antes de escolher, olhe o celular dele e responda três perguntas: ele só manda mensagem de texto no WhatsApp? Liga bastante? Lembra de recarregar? Na i9c, conforme os cards do site em 18/12/2026, quem só usa WhatsApp fica bem no pré-pago **Só WhatsApp**, R$ 18,90 por 30 dias. Quem liga muito ou esquece da recarga vai melhor no **controle**, que renova sozinho, a partir de R$ 40,90 por mês, com ligações ilimitadas. Se a família já tem plano família na i9c, a **linha adicional** custa R$ 19,99 por mês e a conta fica com um filho ou neto. Nenhum plano tem fidelidade, então dá para trocar depois. O número dele pode vir pela [portabilidade](/portabilidade.html), sem trocar. A i9c tem 5G onde houver cobertura.

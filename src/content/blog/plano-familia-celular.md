@@ -24,7 +24,7 @@ faq:
   - q: 'O que acontece se a internet do plano família acabar antes do fim do mês?'
     a: 'A velocidade é reduzida em todas as linhas até a renovação, porque a franquia é uma só para a conta. Não há cobrança extra.'
   - q: 'Cada pessoa da família mantém o próprio número?'
-    a: 'Sim. Cada linha tem o seu número. Dá para trazer os números que a família já usa pela portabilidade, sem taxa de adesão e 100% online. A portabilidade é pedida pelo titular de cada linha; se o chip está no nome de outra pessoa, a troca de titularidade vem antes, na operadora atual.'
+    a: 'Sim. Cada linha tem o seu número. Dá para trazer os números que a família já usa pela portabilidade, com taxa única de R$ 10,00 por número e 100% online. A portabilidade é pedida pelo titular de cada linha; se o chip está no nome de outra pessoa, a troca de titularidade vem antes, na operadora atual.'
   - q: 'O plano família da i9c tem fidelidade?'
     a: 'Não. Nenhum plano da i9c tem fidelidade nem multa por cancelamento.'
 ---
@@ -73,7 +73,7 @@ As ligações continuam ilimitadas. Os apps de mensagem inclusos também não de
 
 ## Como levar os números da família para a i9c
 
-Cada pessoa pode manter o número que já usa. A [portabilidade](/portabilidade.html) é sem taxa de adesão e 100% online. Na portabilidade para o plano família, os números trazidos entram como linhas da mesma conta. Os valores de cada combinação de linhas estão na [página de planos família](/planos-familia.html).
+Cada pessoa pode manter o número que já usa. A [portabilidade](/portabilidade.html) tem taxa única de R$ 10,00 por número e é 100% online. Na portabilidade para o plano família, os números trazidos entram como linhas da mesma conta. Os valores de cada combinação de linhas estão na [página de planos família](/planos-familia.html).
 
 Um cuidado comum em família: a portabilidade é pedida pelo titular de cada linha. Se o chip do filho está no nome da mãe, por exemplo, quem pede é a mãe. Se a linha está no nome de outra pessoa, faça antes a troca de titularidade na operadora atual. O passo a passo está em [como trazer seu número para a i9c](/como-trazer-seu-numero-para-a-i9c.html).
 
