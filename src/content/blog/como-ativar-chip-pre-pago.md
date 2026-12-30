@@ -3,6 +3,7 @@ titulo: 'Chip pré-pago: como comprar, cadastrar e ativar a linha'
 seoTitulo: 'Chip pré-pago: como comprar, cadastrar e ativar · i9c'
 resumo: 'Como funciona o chip pré-pago do pedido ao primeiro uso: o cadastro que a lei exige, como o chip chega, como ativar, a primeira recarga e o que fazer para não perder o número.'
 publicado: 2026-12-15
+atualizado: 2026-12-30
 categoria: planos
 pilar: '/planos-pre-pago.html'
 relacionados: ['pre-pago-ou-controle', 'operadora-pode-cancelar-numero-por-falta-de-recarga']
@@ -22,6 +23,8 @@ faq:
     a: 'O chip chega no seu endereço com as instruções de ativação. Você ativa online, seguindo esse passo a passo, ou com a ajuda do atendimento pelo 0800 800 0900. Na maioria dos celulares a internet se configura sozinha.'
   - q: 'Quanto custa o chip pré-pago da i9c?'
     a: 'Nos cards da página de planos pré-pago em 15/12/2026, o pacote de 1GB por 30 dias sai a partir de R$ 15,99, e o Só WhatsApp custa R$ 18,90 por 30 dias. Não há conta mensal nem fidelidade.'
+  - q: 'Como funciona o chip pré-pago?'
+    a: 'Você paga antes de usar. Cada recarga compra um pacote com internet e prazo de validade. Enquanto o pacote vale, a linha funciona normalmente; quando ele vence ou a internet acaba, você faz uma nova recarga. Não chega fatura e não há fidelidade.'
   - q: 'Posso usar o meu número atual no chip pré-pago?'
     a: 'Pode, pela portabilidade. Ela é gratuita, feita online e fica pronta em até 3 dias úteis. O número precisa estar no seu nome e ser do mesmo DDD. O saldo da operadora antiga não vem junto, então use os créditos antes da troca.'
   - q: 'O chip pré-pago para de funcionar se eu não recarregar?'
@@ -29,6 +32,14 @@ faq:
 ---
 
 **Resposta curta:** para ter um **chip pré-pago**, você escolhe o pacote, faz o cadastro com seus dados e ativa a linha quando o chip chega. O cadastro é obrigatório por lei: nome, endereço completo e documento de identidade ou CPF. Na i9c, o pedido começa no botão "Contratar" da [página de planos pré-pago](/planos-pre-pago.html), que abre a conversa com o atendimento no WhatsApp. O chip é enviado para o seu endereço, com as instruções de ativação. Você ativa online ou com ajuda pelo 0800 800 0900. Na maioria dos celulares a internet se configura sozinha. Depois disso, é só recarregar quando o pacote vencer. Nos cards de 15/12/2026, o pacote de 1GB por 30 dias sai a partir de **R$ 15,99**. Não há fatura nem fidelidade. Quer manter o número que já usa? Peça a [portabilidade](/portabilidade.html) junto. A i9c tem 5G onde houver cobertura.
+
+## Como funciona o pré-pago
+
+No pré-pago você paga antes de usar. Cada recarga compra um pacote com internet e um prazo de validade, de 30 dias nos pacotes da i9c. Enquanto o pacote vale, você liga, manda mensagem e usa a internet. Quando ele vence ou a internet acaba, basta fazer uma nova recarga. Não chega fatura e não há fidelidade.
+
+No controle é diferente: o valor é fixo e renova sozinho todo mês. A comparação dos dois está em [pré-pago ou controle](/blog/pre-pago-ou-controle.html).
+
+E o chip de banca, é pré-pago? O chip avulso vendido em banca ou loja costuma vir para ativar no pré-pago, mas quem define é a operadora do chip: confira na embalagem. O cadastro com os seus dados vale do mesmo jeito.
 
 ## Antes de pedir: confira o sinal e o pacote
 

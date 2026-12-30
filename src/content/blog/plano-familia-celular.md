@@ -3,6 +3,7 @@ titulo: 'Plano família de celular: como funciona e qual escolher para 3, 4 ou 6
 seoTitulo: 'Plano família celular: como funciona, de 2 a 6 linhas · i9c'
 resumo: 'No plano família de celular, o titular e as linhas adicionais dividem a mesma internet numa conta só. Veja como funciona, quanto custa cada plano família da i9c (de 2 a 6 pessoas) e como levar os números da casa.'
 publicado: 2026-12-08
+atualizado: 2026-12-30
 categoria: planos
 pilar: '/planos-familia.html'
 relacionados: ['plano-de-celular-para-2-linhas', 'plano-de-celular-tem-fidelidade']
@@ -72,7 +73,7 @@ As ligações continuam ilimitadas. Os apps de mensagem inclusos também não de
 
 ## Como levar os números da família para a i9c
 
-Cada pessoa pode manter o número que já usa. A [portabilidade](/portabilidade.html) é sem taxa de adesão e 100% online.
+Cada pessoa pode manter o número que já usa. A [portabilidade](/portabilidade.html) é sem taxa de adesão e 100% online. Na portabilidade para o plano família, os números trazidos entram como linhas da mesma conta. Os valores de cada combinação de linhas estão na [página de planos família](/planos-familia.html).
 
 Um cuidado comum em família: a portabilidade é pedida pelo titular de cada linha. Se o chip do filho está no nome da mãe, por exemplo, quem pede é a mãe. Se a linha está no nome de outra pessoa, faça antes a troca de titularidade na operadora atual. O passo a passo está em [como trazer seu número para a i9c](/como-trazer-seu-numero-para-a-i9c.html).
 
