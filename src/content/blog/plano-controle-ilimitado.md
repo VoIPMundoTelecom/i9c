@@ -26,7 +26,7 @@ faq:
   - q: 'Quantos SMS vêm no plano controle?'
     a: 'O Controle 15GB vem com 100 SMS e o Controle 30GB com 200 SMS por mês. O de cada plano aparece no card da página de planos controle.'
   - q: 'Como contratar o plano controle da i9c?'
-    a: 'Na página de planos controle, escolha a franquia (15GB, 30GB ou 80GB) e toque em Contratar no card do plano. O preço de cada plano aparece no próprio card. Se quiser manter o número que já usa, a portabilidade é sem taxa de adesão, 100% online, e a linha fica ativa em até 3 dias úteis.'
+    a: 'Na página de planos controle, escolha a franquia (15GB, 30GB ou 80GB) e toque em Contratar no card do plano. O preço de cada plano aparece no próprio card. Se quiser manter o número que já usa, a portabilidade tem taxa única de R$ 10,00 por número, é 100% online, e a linha fica ativa em até 3 dias úteis.'
   - q: 'O plano controle ilimitado tem fidelidade?'
     a: 'Não. Nenhum plano da i9c tem fidelidade nem multa por cancelamento. Você pode sair quando quiser.'
 ---
@@ -85,7 +85,7 @@ Vai contratar para duas pessoas? Antes, compare com o plano família em [plano d
 
 Nenhum plano da i9c tem fidelidade nem multa por cancelamento. Se o plano não servir mais, você sai sem multa. O que a regra da Anatel permite sobre fidelidade está em [plano de celular tem fidelidade?](/blog/plano-de-celular-tem-fidelidade.html).
 
-Quer manter o número que já usa? A [portabilidade](/portabilidade.html) é sem taxa de adesão e 100% online.
+Quer manter o número que já usa? A [portabilidade](/portabilidade.html) tem taxa única de R$ 10,00 por número e é 100% online.
 
 ## E para ligar pelo computador?
 

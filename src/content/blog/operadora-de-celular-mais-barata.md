@@ -21,7 +21,7 @@ faq:
   - q: 'Pré-pago sai mais barato que controle?'
     a: 'Para quem usa pouca internet e lembra de recarregar, costuma sair. O controle tem valor fixo todo mês, com internet, ligações ilimitadas e pacote de SMS, e não depende de recarga. Quem liga muito ou usa dados todo dia pode gastar menos no controle do que em várias recargas.'
   - q: 'Trocar de operadora faz perder o número?'
-    a: 'Não. Pela portabilidade, o número vai junto. Na i9c, a portabilidade não tem taxa de adesão nem fidelidade, e a linha fica ativa em até 3 dias úteis. O número precisa estar no nome de quem pede.'
+    a: 'Não. Pela portabilidade, o número vai junto. Na i9c, a portabilidade tem taxa única de R$ 10,00 por número, sem fidelidade, e a linha fica ativa em até 3 dias úteis. O número precisa estar no nome de quem pede.'
   - q: 'O que acontece se eu ficar sem recarga no pré-pago?'
     a: 'A operadora avisa quando os créditos acabam ou vencem. Quinze dias depois do aviso, sem recarga, a linha pode ser suspensa, mas continua ligando para emergência. O cancelamento só pode acontecer depois de 60 dias de suspensão, com novo aviso.'
 ---
@@ -65,7 +65,7 @@ No pré-pago, ficar sem recarga não faz perder o número de uma vez. A operador
 
 ## Trocar sem perder o número
 
-A troca é pela [portabilidade](/portabilidade.html): sem taxa de adesão, sem fidelidade e, em até 3 dias úteis, a linha fica ativa na i9c com o mesmo número.
+A troca é pela [portabilidade](/portabilidade.html): com taxa única de R$ 10,00 por número, sem fidelidade e, em até 3 dias úteis, a linha fica ativa na i9c com o mesmo número.
 
 Para quem tem empresa, a conta de telefone fixo também pesa. A Voipmundo, do Grupo IVM, mostra como manter o número da empresa na nuvem no [PABX virtual](https://voipmundo.com.br/pabx-virtual/?utm_source=i9c&utm_medium=blog&utm_campaign=operadora-de-celular-mais-barata).
 

@@ -28,7 +28,7 @@ faq:
   - q: 'Plano móvel para empresas ou plano controle: qual escolher?'
     a: 'Na i9c, a linha de 15GB custa o mesmo nos dois (R$ 40,90, valores do site em 01/12/2026). O plano móvel para empresas junta várias linhas numa única gestão, cada uma na faixa que a função pede, de 3GB a 160GB. O plano controle atende uma linha só, nas faixas de 15GB, 30GB e 80GB.'
   - q: 'Dá para trazer os números que a empresa já usa?'
-    a: 'Sim. A portabilidade é sem taxa de adesão, 100% online, e cada linha fica ativa em até 3 dias úteis.'
+    a: 'Sim. A portabilidade tem taxa única de R$ 10,00 por número, é 100% online, e cada linha fica ativa em até 3 dias úteis.'
   - q: 'O número fica com a empresa se o funcionário sair?'
     a: 'Sim. A linha é contratada pela empresa, então o número que os clientes conhecem continua com ela e pode passar para quem assumir a função.'
   - q: 'A gestão dos celulares da equipe está incluída?'
@@ -84,7 +84,7 @@ Antes de pedir propostas, monte uma lista com os mesmos itens para todas as ofer
 - **ligações e SMS:** as ligações são ilimitadas para qualquer operadora? Quantos SMS vêm em cada faixa?
 - **apps que não descontam da franquia:** quais estão inclusos (na i9c, WhatsApp, Facebook e Instagram, sem direct e messenger, além de Outlook e Waze)?
 - **fidelidade e multa:** dá para incluir, trocar ou cancelar linhas sem multa quando a equipe mudar?
-- **portabilidade:** os números que os clientes já conhecem vêm junto, sem taxa?
+- **portabilidade:** os números que os clientes já conhecem vêm junto, e qual é a taxa?
 - **gestão dos aparelhos:** a empresa consegue cuidar dos celulares de trabalho (localizar, instalar apps, bloquear um aparelho perdido)?
 - **cobertura:** o sinal chega onde a equipe trabalha? Confira no mapa da operadora, endereço por endereço.
 
@@ -111,7 +111,7 @@ Na i9c, toda linha do plano para empresas vem com o Karretel Completo, a gestão
 
 ## Como contratar sem trocar o número de ninguém
 
-Se a empresa já tem números conhecidos pelos clientes, eles vêm pela [portabilidade](/portabilidade.html): sem taxa de adesão, 100% online, e cada linha fica ativa em até 3 dias úteis. O passo a passo está em [como trazer seu número para a i9c](/como-trazer-seu-numero-para-a-i9c.html). A portabilidade numérica é um direito regulado pela [Anatel](https://www.gov.br/anatel/pt-br).
+Se a empresa já tem números conhecidos pelos clientes, eles vêm pela [portabilidade](/portabilidade.html): com taxa única de R$ 10,00 por número, 100% online, e cada linha fica ativa em até 3 dias úteis. O passo a passo está em [como trazer seu número para a i9c](/como-trazer-seu-numero-para-a-i9c.html). A portabilidade numérica é um direito regulado pela [Anatel](https://www.gov.br/anatel/pt-br).
 
 Antes de fechar, confira o sinal onde a equipe trabalha no [mapa de cobertura](/mapa-de-cobertura.html): a i9c tem 5G onde houver cobertura. A i9c também atende órgãos públicos, como prefeituras e autarquias, em todo o Brasil.
 

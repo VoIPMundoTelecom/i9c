@@ -1,8 +1,8 @@
 // Confere o de-para CODIGO_GIVM (src/data/planos.ts) contra o catálogo i9c publicado pelo givm.
 // Uso: npm run check:de-para -- <arquivo.json | URL>
 //      (padrão: https://api.givm.com.br/api/public/i9c/planos, a rota proposta no givm_Frontend#216)
-// Aceita uma lista de planos ({codigo, nome, valorMensalCentavos, ...}) ou {items: [...]}.
-// Falha se: algum plano do site estiver sem código, o código não existir no catálogo, o preço do
+// Aceita uma lista de planos ({id, nome, valorMensalCentavos, ...}) ou {items: [...]}.
+// Plano sem id no de-para fica no WhatsApp. Falha se: o id não existir no catálogo, o preço do
 // catálogo for diferente do preço do site, ou dois ids do site apontarem para o mesmo código.
 import { readFileSync } from 'node:fs';
 import { CONTRATAR, CODIGO_GIVM, PRECO_CONTRATAR } from '../src/data/planos.ts';
@@ -20,20 +20,20 @@ async function carregar(origem) {
 
 const bruto = await carregar(ORIGEM);
 const catalogo = Array.isArray(bruto) ? bruto : bruto.items ?? [];
-const porCodigo = new Map(catalogo.filter((p) => p.codigo).map((p) => [p.codigo, p]));
+const porCodigo = new Map(catalogo.filter((p) => p.id).map((p) => [p.id, p]));
 const erros = [];
 const usados = new Map();
 
-console.log(`Catálogo: ${ORIGEM} (${catalogo.length} planos, ${porCodigo.size} com código)\n`);
-console.log('id do site'.padEnd(18), 'código'.padEnd(10), 'site'.padStart(9), 'givm'.padStart(9), ' nome no givm');
+console.log(`Catálogo: ${ORIGEM} (${catalogo.length} planos, ${porCodigo.size} com id)\n`);
+console.log('id do site'.padEnd(18), 'id'.padEnd(37), 'site'.padStart(9), 'givm'.padStart(9), ' nome no givm');
 for (const id of Object.keys(CONTRATAR)) {
   const codigo = CODIGO_GIVM[id];
   const site = PRECO_CONTRATAR[id];
   const p = codigo ? porCodigo.get(codigo) : undefined;
   const givm = p?.valorMensalCentavos != null ? p.valorMensalCentavos / 100 : undefined;
-  console.log(id.padEnd(18), String(codigo ?? '—').padEnd(10), site.toFixed(2).padStart(9),
+  console.log(id.padEnd(18), String(codigo ?? '—').padEnd(37), site.toFixed(2).padStart(9),
     (givm != null ? givm.toFixed(2) : '—').padStart(9), '', p?.nome ?? '');
-  if (!codigo) { erros.push(`${id}: sem código em CODIGO_GIVM`); continue; }
+  if (!codigo) continue; // sem id = contratação pelo WhatsApp
   if (usados.has(codigo)) erros.push(`${id}: código ${codigo} já usado por ${usados.get(codigo)}`);
   usados.set(codigo, id);
   if (!p) { erros.push(`${id}: ${codigo} não está no catálogo`); continue; }

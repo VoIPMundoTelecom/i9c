@@ -21,12 +21,11 @@ import { CATALOGO, idDoCard, precoCatalogo } from './catalogo-givm.ts';
 
 /**
  * Destino de todos os botões "Contratar" (cards, home, 404 e topo do site).
- * [bloqueado: liberação do Fabricio] — formulário = 'https://contratar.i9c.net.br/' (o plano vai
- * em ?plano=<código do givm>, ver CODIGO_GIVM). Só trocar esta linha depois do OK e com o de-para
- * completo: com algum código vazio o build quebra.
- * Enquanto for o WhatsApp, o plano vai no texto da mensagem.
+ * Formulário no ar desde 30/12/2026: o plano vai em ?plano=<id do plano no givm>, ver CODIGO_GIVM. Plano sem id no
+ * de-para continua no WhatsApp, com o plano no texto da mensagem.
+ * Para desligar o formulário no site: voltar esta linha para EMPRESA.whatsapp.
  */
-export const CONTRATAR_URL: string = EMPRESA.whatsapp;
+export const CONTRATAR_URL: string = 'https://contratar.i9c.net.br/';
 
 /** Todos os planos com botão "Contratar": id (vai em ?plano=) → nome usado na mensagem do WhatsApp. */
 export const CONTRATAR = {
@@ -70,9 +69,9 @@ export const CONTRATAR = {
 export type ContratarId = keyof typeof CONTRATAR;
 
 /**
- * De-para id do site → código do plano no catálogo do givm (o givm gera <prefixo>-<n>, na i9c "I9C-<n>").
- * [bloqueado: catálogo i9c da S1 não publicado] — preencher com o que vier de GET /public/i9c/planos
- * e conferir com `npm run check:de-para`. null = ainda sem código (o formulário não pode ser ligado).
+ * De-para id do site → id (UUID) do plano no givm, o que o formulário lê em ?plano=. Vem de GET /public/i9c/planos;
+ * conferir com `npm run check:de-para`. Só Black e Flex: são os planos com mensalidade que o formulário vende.
+ * null = contratação pelo WhatsApp (pré-pago, controle, família e empresas não têm plano próprio no givm).
  */
 export const CODIGO_GIVM: Record<ContratarId, string | null> = {
   'prepago-whatsapp': null,
@@ -80,22 +79,22 @@ export const CODIGO_GIVM: Record<ContratarId, string | null> = {
   'prepago-10gb': null,
   'prepago-30gb': null,
   'black-1gb': null,
-  'black-3gb': null,
-  'black-5gb': null,
-  'black-6gb': null,
-  'black-10gb': null,
-  'black-12gb': null,
-  'black-15gb': null,
-  'black-20gb': null,
-  'black-24gb': null,
-  'black-30gb': null,
-  'black-40gb': null,
-  'black-50gb': null,
-  'black-60gb': null,
-  'flex-10gb': null,
-  'flex-20gb': null,
-  'flex-50gb': null,
-  'flex-100gb': null,
+  'black-3gb': '5aea0e92-2ce0-44e1-aa6c-de94e003de87',
+  'black-5gb': '236a7813-d2c0-4259-bf50-e8eda1d88fdd',
+  'black-6gb': 'e0833991-1186-4c54-84bb-0567b8730644',
+  'black-10gb': '256031ac-676f-4d4d-9b94-21215b67ea8c',
+  'black-12gb': 'a7bf4500-78cc-433e-897e-1a941fb572af',
+  'black-15gb': '0cb525f3-707b-4d19-a0e1-8f15af391317',
+  'black-20gb': 'c0a6ced9-239e-47ab-8e96-b306ff5c5a28',
+  'black-24gb': 'fdd9b616-ae44-4b31-aab1-bec08bc83c54',
+  'black-30gb': 'dea3020c-3e47-462b-a066-e5cc58ae9470',
+  'black-40gb': '36a8ebf0-35dd-40a2-957a-02e4c3c45d07',
+  'black-50gb': 'dddcfd7a-f818-49ab-b3de-4c620c496ae3',
+  'black-60gb': '4857c5c4-9593-401f-9737-7cd5553143e5',
+  'flex-10gb': '78a077dd-91e9-4087-b727-3002915148bb',
+  'flex-20gb': '51796afc-7892-44ea-a064-e20f9069c1db',
+  'flex-50gb': '90a509a3-1a1b-4e80-87b9-331a364cd31b',
+  'flex-100gb': '15bb3e4c-25d0-4b5e-8893-ab36b218a779',
   'controle-15gb': null,
   'controle-30gb': null,
   'controle-80gb': null,
@@ -113,22 +112,22 @@ export const CODIGO_GIVM: Record<ContratarId, string | null> = {
 const viaWhatsapp = () => CONTRATAR_URL.startsWith(EMPRESA.whatsapp);
 const whatsapp = (msg: string) => `${EMPRESA.whatsapp}?text=${encodeURIComponent(msg)}`;
 
-/** Link do formulário para o plano: ?plano=<código do givm>. Sem código no de-para = erro (quebra o build). */
+/** Link do formulário para o plano: ?plano=<id do givm>. Sem id no de-para = erro (contratarUrl usa o WhatsApp antes). */
 export function formularioUrl(base: string, id: ContratarId): string {
   const codigo = CODIGO_GIVM[id];
-  if (!codigo) throw new Error(`De-para incompleto: ${id} sem código do givm em CODIGO_GIVM`);
+  if (!codigo) throw new Error(`De-para incompleto: ${id} sem id do givm em CODIGO_GIVM`);
   return `${base}?plano=${encodeURIComponent(codigo)}`;
 }
 
 /**
  * Botão "Contratar": sem id = topo do site (formulário sem plano escolhido).
- * `mensagem` (páginas en/es): só troca o texto do WhatsApp enquanto o destino for o WhatsApp;
- * com o formulário no ar o link é idêntico nos 3 idiomas (?plano=<código do givm>).
+ * `mensagem` (páginas en/es): só troca o texto do WhatsApp (planos sem id no de-para);
+ * no formulário o link é idêntico nos 3 idiomas (?plano=<id do givm>).
  */
 export function contratarUrl(id?: string, mensagem?: string): string {
   if (id !== undefined && !(id in CONTRATAR)) throw new Error(`Plano desconhecido em contratarUrl: ${id}`);
   const nome = id ? CONTRATAR[id as ContratarId] : '';
-  if (viaWhatsapp()) return whatsapp(mensagem ?? (nome ? `Olá! Quero contratar o plano ${nome} da i9c.` : 'Olá! Quero contratar um plano da i9c.'));
+  if (viaWhatsapp() || (id && !CODIGO_GIVM[id as ContratarId])) return whatsapp(mensagem ?? (nome ? `Olá! Quero contratar o plano ${nome} da i9c.` : 'Olá! Quero contratar um plano da i9c.'));
   return id ? formularioUrl(CONTRATAR_URL, id as ContratarId) : CONTRATAR_URL;
 }
 

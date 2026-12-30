@@ -26,7 +26,7 @@ faq:
   - q: 'O que acontece quando a internet compartilhada acaba?'
     a: 'A velocidade é reduzida, sem cobrança extra. As ligações continuam ilimitadas e os apps inclusos seguem sem descontar da franquia.'
   - q: 'Posso trazer os dois números que já uso?'
-    a: 'Sim. A portabilidade é sem taxa de adesão, 100% online, e a linha fica ativa em até 3 dias úteis.'
+    a: 'Sim. A portabilidade tem taxa única de R$ 10,00 por número, é 100% online, e a linha fica ativa em até 3 dias úteis.'
   - q: 'Se eu me arrepender, pago multa?'
     a: 'Não. Nenhum plano i9c tem fidelidade nem multa por cancelamento, então dá para trocar de família para controle (ou o contrário) quando o uso mudar.'
 ---
@@ -88,7 +88,7 @@ Os mesmos preços da tabela, aplicados a situações comuns de quem procura plan
 
 ## Dá para levar os números que vocês já usam?
 
-Dá. A [portabilidade](/portabilidade.html) é sem taxa de adesão, 100% online, e a linha fica ativa em até 3 dias úteis. O passo a passo está no guia de [como trazer seu número para a i9c](/como-trazer-seu-numero-para-a-i9c.html). A portabilidade numérica é um direito do consumidor regulado pela [Anatel](https://www.gov.br/anatel/pt-br).
+Dá. A [portabilidade](/portabilidade.html) tem taxa única de R$ 10,00 por número, é 100% online, e a linha fica ativa em até 3 dias úteis. O passo a passo está no guia de [como trazer seu número para a i9c](/como-trazer-seu-numero-para-a-i9c.html). A portabilidade numérica é um direito do consumidor regulado pela [Anatel](https://www.gov.br/anatel/pt-br).
 
 Se uma das linhas é só para mensagem (o celular do avô, a linha de reserva), talvez nem precise de plano mensal: veja para quem serve o [chip só WhatsApp](/chip-so-whatsapp.html).
 

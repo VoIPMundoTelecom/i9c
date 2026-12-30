@@ -23,7 +23,7 @@ faq:
   - q: 'O que acontece se eu esquecer de recarregar o pré-pago?'
     a: 'Pelas regras da Anatel, quando os créditos acabam ou vencem a operadora avisa. Quinze dias depois do aviso, sem recarga, a linha pode ser suspensa. O cancelamento só pode acontecer depois de 60 dias de suspensão, com novo aviso: pelo menos 75 dias depois do primeiro aviso.'
   - q: 'Dá para trocar de pré-pago para controle sem perder o número?'
-    a: 'Sim. O número continua o mesmo, e nenhum plano da i9c tem fidelidade ou multa. Se o número está em outra operadora, ele vem pela portabilidade, sem taxa de adesão e 100% online.'
+    a: 'Sim. O número continua o mesmo, e nenhum plano da i9c tem fidelidade ou multa. Se o número está em outra operadora, ele vem pela portabilidade, com taxa única de R$ 10,00 por número e 100% online.'
 ---
 
 **Resposta curta:** pré-pago ou controle? A diferença está em como você paga. No **pré-pago**, você compra uma recarga quando quer e ela vale pelo prazo do pacote. Não há conta mensal. No **controle**, o valor é fixo e o plano renova sozinho todo mês, com internet, ligações ilimitadas e pacote de SMS. Na i9c, conforme os cards do site em 11/12/2026, o pré-pago começa em **R$ 15,99** (1GB por 30 dias) e o controle em **R$ 40,90 por mês** (15GB, ligações ilimitadas e pacote de 100 SMS). Usa só WhatsApp ou pouca internet? O pré-pago costuma sair mais barato. Liga e usa dados todo dia? O controle dá menos trabalho e não depende de lembrar da recarga. Em nenhum dos dois há fidelidade, então dá para trocar depois. A i9c tem 5G onde houver cobertura. Veja os [planos pré-pago](/planos-pre-pago.html) e os [planos controle](/planos-controle.html).
@@ -78,7 +78,7 @@ Na dúvida, comece pelo pré-pago. Se a recarga começar a pesar ou a sair todo 
 
 Nenhum plano da i9c tem fidelidade nem multa por cancelamento. Dá para começar no pré-pago e ir para o controle quando o uso mudar, ou o contrário. O que a Anatel diz sobre fidelidade está em [plano de celular tem fidelidade?](/blog/plano-de-celular-tem-fidelidade.html).
 
-Quer levar o número que já usa? A [portabilidade](/portabilidade.html) é sem taxa de adesão, 100% online, e a linha fica ativa em até 3 dias úteis. A portabilidade numérica é um direito regulado pela [Anatel](https://www.gov.br/anatel/pt-br). Antes de trocar, confira o sinal no seu endereço no [mapa de cobertura](/mapa-de-cobertura.html).
+Quer levar o número que já usa? A [portabilidade](/portabilidade.html) tem taxa única de R$ 10,00 por número, é 100% online, e a linha fica ativa em até 3 dias úteis. A portabilidade numérica é um direito regulado pela [Anatel](https://www.gov.br/anatel/pt-br). Antes de trocar, confira o sinal no seu endereço no [mapa de cobertura](/mapa-de-cobertura.html).
 
 ## E para ligar pelo Wi-Fi?
 
