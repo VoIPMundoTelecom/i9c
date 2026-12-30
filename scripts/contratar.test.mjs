@@ -35,7 +35,7 @@ test('de-para: UUID do givm em todo Black/Flex do catálogo, sem repetir; os out
   for (const c of preenchidos) assert.match(c, /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/);
   assert.equal(new Set(preenchidos).size, preenchidos.length, 'código do givm repetido');
   for (const [id, codigo] of Object.entries(CODIGO_GIVM)) {
-    const noFormulario = /^(black|flex)-/.test(id) && id !== 'black-1gb'; // Black 1GB não existe no givm
+    const noFormulario = /^(black|flex)-/.test(id);
     assert.equal(Boolean(codigo), noFormulario, id);
   }
 });

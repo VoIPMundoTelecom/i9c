@@ -1,7 +1,12 @@
 {
   "origem": "https://api.givm.com.br/api/public/planos?marca=i9c",
-  "consultadoEm": "2026-11-26",
+  "consultadoEm": "2026-12-30",
   "planos": [
+    {
+      "id": "623cca67-487e-4a3b-be08-71d2db42b16d",
+      "nome": "+Black 01GB",
+      "valorMensalCentavos": 1599
+    },
     {
       "id": "993bf928-ebb4-4350-b0b7-061f1ee10aa0",
       "nome": "+Black WhatsAPP",
